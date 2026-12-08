@@ -1,0 +1,40 @@
+[
+ {
+  "_id": {
+   "$oid": "a5f4852d0db6d6a34d4ec88c"
+  },
+  "user": {
+   "$oid": "ea8cf361e506d4784caedb29"
+  },
+  "type": "assignment",
+  "message": "New assignment in CS301: Peer review report",
+  "link": "/courses/dfd0ee74df0fcf37e7794138",
+  "read": false,
+  "createdAt": {
+   "$date": "2026-12-04T09:00:00.000Z"
+  },
+  "updatedAt": {
+   "$date": "2026-12-04T09:00:00.000Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "8167c2ddb1d1b2198c91f750"
+  },
+  "user": {
+   "$oid": "9dfffe450852c20c8876f6e5"
+  },
+  "type": "submission",
+  "message": "Mona Adel submitted \"Peer review report\" (CS301).",
+  "link": "/submissions",
+  "read": false,
+  "createdAt": {
+   "$date": "2026-12-05T07:00:00.000Z"
+  },
+  "updatedAt": {
+   "$date": "2026-12-05T09:00:00.000Z"
+  },
+  "__v": 0
+ }
+]

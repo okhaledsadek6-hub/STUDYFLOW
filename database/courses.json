@@ -1,0 +1,102 @@
+[
+ {
+  "_id": {
+   "$oid": "dfd0ee74df0fcf37e7794138"
+  },
+  "title": "Web Engineering & Architecture",
+  "code": "CS301",
+  "description": "Full-stack design, REST APIs, security and deployment.",
+  "owner": {
+   "$oid": "9dfffe450852c20c8876f6e5"
+  },
+  "status": "active",
+  "capacity": 40,
+  "createdAt": {
+   "$date": "2026-10-16T09:00:00.000Z"
+  },
+  "updatedAt": {
+   "$date": "2026-10-16T09:00:00.000Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "d301d51c73d7f117bbbab5bd"
+  },
+  "title": "Machine Learning Foundations",
+  "code": "CS320",
+  "description": "Supervised learning, evaluation and model selection.",
+  "owner": {
+   "$oid": "9dfffe450852c20c8876f6e5"
+  },
+  "status": "active",
+  "capacity": 35,
+  "createdAt": {
+   "$date": "2026-10-16T09:00:00.000Z"
+  },
+  "updatedAt": {
+   "$date": "2026-10-16T09:00:00.000Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "bccb6e8ee166c825c607f79d"
+  },
+  "title": "Big Data Systems",
+  "code": "CS340",
+  "description": "Distributed storage and processing pipelines.",
+  "owner": {
+   "$oid": "ba7ca430b23b614c7f0b05f7"
+  },
+  "status": "active",
+  "capacity": 30,
+  "createdAt": {
+   "$date": "2026-10-16T09:00:00.000Z"
+  },
+  "updatedAt": {
+   "$date": "2026-10-16T09:00:00.000Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "af8acfa3a4d4ded10bca28d0"
+  },
+  "title": "Software Engineering Studio",
+  "code": "CS360",
+  "description": "Agile teams, testing and code review.",
+  "owner": {
+   "$oid": "ba7ca430b23b614c7f0b05f7"
+  },
+  "status": "active",
+  "capacity": 30,
+  "createdAt": {
+   "$date": "2026-10-16T09:00:00.000Z"
+  },
+  "updatedAt": {
+   "$date": "2026-10-16T09:00:00.000Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "bd5e49bde93f5e8a07e86d7a"
+  },
+  "title": "Computer Graphics (draft)",
+  "code": "CS380",
+  "description": "Rendering pipelines. Not yet open.",
+  "owner": {
+   "$oid": "ba7ca430b23b614c7f0b05f7"
+  },
+  "status": "draft",
+  "capacity": 25,
+  "createdAt": {
+   "$date": "2026-10-16T09:00:00.000Z"
+  },
+  "updatedAt": {
+   "$date": "2026-10-16T09:00:00.000Z"
+  },
+  "__v": 0
+ }
+]

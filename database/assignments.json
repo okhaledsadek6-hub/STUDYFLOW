@@ -1,0 +1,402 @@
+[
+ {
+  "_id": {
+   "$oid": "280f3048101ed194c77a4b82"
+  },
+  "course": {
+   "$oid": "dfd0ee74df0fcf37e7794138"
+  },
+  "title": "Project proposal",
+  "description": "Project proposal for CS301.",
+  "dueDate": {
+   "$date": "2026-11-15T09:00:00.000Z"
+  },
+  "maxScore": 100,
+  "reminderSent": true,
+  "createdBy": {
+   "$oid": "9dfffe450852c20c8876f6e5"
+  },
+  "createdAt": {
+   "$date": "2026-10-21T09:00:00.000Z"
+  },
+  "updatedAt": {
+   "$date": "2026-10-21T09:00:00.000Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "122959e45aedd4e55e431363"
+  },
+  "course": {
+   "$oid": "dfd0ee74df0fcf37e7794138"
+  },
+  "title": "Midterm lab",
+  "description": "Midterm lab for CS301.",
+  "dueDate": {
+   "$date": "2026-11-28T09:00:00.000Z"
+  },
+  "maxScore": 50,
+  "reminderSent": true,
+  "createdBy": {
+   "$oid": "9dfffe450852c20c8876f6e5"
+  },
+  "createdAt": {
+   "$date": "2026-10-21T09:00:00.000Z"
+  },
+  "updatedAt": {
+   "$date": "2026-10-21T09:00:00.000Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "a717bf08655f000d35936201"
+  },
+  "course": {
+   "$oid": "dfd0ee74df0fcf37e7794138"
+  },
+  "title": "Peer review report",
+  "description": "Peer review report for CS301.",
+  "dueDate": {
+   "$date": "2026-12-06T09:00:00.000Z"
+  },
+  "maxScore": 100,
+  "reminderSent": false,
+  "createdBy": {
+   "$oid": "9dfffe450852c20c8876f6e5"
+  },
+  "createdAt": {
+   "$date": "2026-10-21T09:00:00.000Z"
+  },
+  "updatedAt": {
+   "$date": "2026-10-21T09:00:00.000Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "cc6941823508914ee75a4822"
+  },
+  "course": {
+   "$oid": "dfd0ee74df0fcf37e7794138"
+  },
+  "title": "Final project",
+  "description": "Final project for CS301.",
+  "dueDate": {
+   "$date": "2026-12-23T09:00:00.000Z"
+  },
+  "maxScore": 200,
+  "reminderSent": false,
+  "createdBy": {
+   "$oid": "9dfffe450852c20c8876f6e5"
+  },
+  "createdAt": {
+   "$date": "2026-10-21T09:00:00.000Z"
+  },
+  "updatedAt": {
+   "$date": "2026-10-21T09:00:00.000Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "faf12ff332e00a5ebb12972c"
+  },
+  "course": {
+   "$oid": "d301d51c73d7f117bbbab5bd"
+  },
+  "title": "Project proposal",
+  "description": "Project proposal for CS320.",
+  "dueDate": {
+   "$date": "2026-11-16T09:00:00.000Z"
+  },
+  "maxScore": 100,
+  "reminderSent": true,
+  "createdBy": {
+   "$oid": "9dfffe450852c20c8876f6e5"
+  },
+  "createdAt": {
+   "$date": "2026-10-21T09:00:00.000Z"
+  },
+  "updatedAt": {
+   "$date": "2026-10-21T09:00:00.000Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "8147081e0ef4b793b96bd25b"
+  },
+  "course": {
+   "$oid": "d301d51c73d7f117bbbab5bd"
+  },
+  "title": "Midterm lab",
+  "description": "Midterm lab for CS320.",
+  "dueDate": {
+   "$date": "2026-11-29T09:00:00.000Z"
+  },
+  "maxScore": 50,
+  "reminderSent": true,
+  "createdBy": {
+   "$oid": "9dfffe450852c20c8876f6e5"
+  },
+  "createdAt": {
+   "$date": "2026-10-21T09:00:00.000Z"
+  },
+  "updatedAt": {
+   "$date": "2026-10-21T09:00:00.000Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "e05695be231b7a907ef9f9f5"
+  },
+  "course": {
+   "$oid": "d301d51c73d7f117bbbab5bd"
+  },
+  "title": "Peer review report",
+  "description": "Peer review report for CS320.",
+  "dueDate": {
+   "$date": "2026-12-07T09:00:00.000Z"
+  },
+  "maxScore": 100,
+  "reminderSent": false,
+  "createdBy": {
+   "$oid": "9dfffe450852c20c8876f6e5"
+  },
+  "createdAt": {
+   "$date": "2026-10-21T09:00:00.000Z"
+  },
+  "updatedAt": {
+   "$date": "2026-10-21T09:00:00.000Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "1f0a9f4f0fea6646f55669ff"
+  },
+  "course": {
+   "$oid": "d301d51c73d7f117bbbab5bd"
+  },
+  "title": "Final project",
+  "description": "Final project for CS320.",
+  "dueDate": {
+   "$date": "2026-12-24T09:00:00.000Z"
+  },
+  "maxScore": 200,
+  "reminderSent": false,
+  "createdBy": {
+   "$oid": "9dfffe450852c20c8876f6e5"
+  },
+  "createdAt": {
+   "$date": "2026-10-21T09:00:00.000Z"
+  },
+  "updatedAt": {
+   "$date": "2026-10-21T09:00:00.000Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "8775199eef9f0e290ae7ae0b"
+  },
+  "course": {
+   "$oid": "bccb6e8ee166c825c607f79d"
+  },
+  "title": "Project proposal",
+  "description": "Project proposal for CS340.",
+  "dueDate": {
+   "$date": "2026-11-17T09:00:00.000Z"
+  },
+  "maxScore": 100,
+  "reminderSent": true,
+  "createdBy": {
+   "$oid": "ba7ca430b23b614c7f0b05f7"
+  },
+  "createdAt": {
+   "$date": "2026-10-21T09:00:00.000Z"
+  },
+  "updatedAt": {
+   "$date": "2026-10-21T09:00:00.000Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "b5863f9bbb246f7465cd5a40"
+  },
+  "course": {
+   "$oid": "bccb6e8ee166c825c607f79d"
+  },
+  "title": "Midterm lab",
+  "description": "Midterm lab for CS340.",
+  "dueDate": {
+   "$date": "2026-11-30T09:00:00.000Z"
+  },
+  "maxScore": 50,
+  "reminderSent": true,
+  "createdBy": {
+   "$oid": "ba7ca430b23b614c7f0b05f7"
+  },
+  "createdAt": {
+   "$date": "2026-10-21T09:00:00.000Z"
+  },
+  "updatedAt": {
+   "$date": "2026-10-21T09:00:00.000Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "ebb04bc1114ebf3db548afa8"
+  },
+  "course": {
+   "$oid": "bccb6e8ee166c825c607f79d"
+  },
+  "title": "Peer review report",
+  "description": "Peer review report for CS340.",
+  "dueDate": {
+   "$date": "2026-12-08T09:00:00.000Z"
+  },
+  "maxScore": 100,
+  "reminderSent": false,
+  "createdBy": {
+   "$oid": "ba7ca430b23b614c7f0b05f7"
+  },
+  "createdAt": {
+   "$date": "2026-10-21T09:00:00.000Z"
+  },
+  "updatedAt": {
+   "$date": "2026-10-21T09:00:00.000Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "54776b682b9c16151ea96368"
+  },
+  "course": {
+   "$oid": "bccb6e8ee166c825c607f79d"
+  },
+  "title": "Final project",
+  "description": "Final project for CS340.",
+  "dueDate": {
+   "$date": "2026-12-25T09:00:00.000Z"
+  },
+  "maxScore": 200,
+  "reminderSent": false,
+  "createdBy": {
+   "$oid": "ba7ca430b23b614c7f0b05f7"
+  },
+  "createdAt": {
+   "$date": "2026-10-21T09:00:00.000Z"
+  },
+  "updatedAt": {
+   "$date": "2026-10-21T09:00:00.000Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "43d90dc6f85d979879f7893b"
+  },
+  "course": {
+   "$oid": "af8acfa3a4d4ded10bca28d0"
+  },
+  "title": "Project proposal",
+  "description": "Project proposal for CS360.",
+  "dueDate": {
+   "$date": "2026-11-18T09:00:00.000Z"
+  },
+  "maxScore": 100,
+  "reminderSent": true,
+  "createdBy": {
+   "$oid": "ba7ca430b23b614c7f0b05f7"
+  },
+  "createdAt": {
+   "$date": "2026-10-21T09:00:00.000Z"
+  },
+  "updatedAt": {
+   "$date": "2026-10-21T09:00:00.000Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "ae75d4d952b55b8308871e8a"
+  },
+  "course": {
+   "$oid": "af8acfa3a4d4ded10bca28d0"
+  },
+  "title": "Midterm lab",
+  "description": "Midterm lab for CS360.",
+  "dueDate": {
+   "$date": "2026-12-01T09:00:00.000Z"
+  },
+  "maxScore": 50,
+  "reminderSent": true,
+  "createdBy": {
+   "$oid": "ba7ca430b23b614c7f0b05f7"
+  },
+  "createdAt": {
+   "$date": "2026-10-21T09:00:00.000Z"
+  },
+  "updatedAt": {
+   "$date": "2026-10-21T09:00:00.000Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "5f4575355d5f5916893c8452"
+  },
+  "course": {
+   "$oid": "af8acfa3a4d4ded10bca28d0"
+  },
+  "title": "Peer review report",
+  "description": "Peer review report for CS360.",
+  "dueDate": {
+   "$date": "2026-12-09T09:00:00.000Z"
+  },
+  "maxScore": 100,
+  "reminderSent": false,
+  "createdBy": {
+   "$oid": "ba7ca430b23b614c7f0b05f7"
+  },
+  "createdAt": {
+   "$date": "2026-10-21T09:00:00.000Z"
+  },
+  "updatedAt": {
+   "$date": "2026-10-21T09:00:00.000Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "6ca7aa416823392266a173b5"
+  },
+  "course": {
+   "$oid": "af8acfa3a4d4ded10bca28d0"
+  },
+  "title": "Final project",
+  "description": "Final project for CS360.",
+  "dueDate": {
+   "$date": "2026-12-26T09:00:00.000Z"
+  },
+  "maxScore": 200,
+  "reminderSent": false,
+  "createdBy": {
+   "$oid": "ba7ca430b23b614c7f0b05f7"
+  },
+  "createdAt": {
+   "$date": "2026-10-21T09:00:00.000Z"
+  },
+  "updatedAt": {
+   "$date": "2026-10-21T09:00:00.000Z"
+  },
+  "__v": 0
+ }
+]

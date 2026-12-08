@@ -1,0 +1,86 @@
+[
+ {
+  "_id": {
+   "$oid": "c2b6fc09fc86b35d1fd6c936"
+  },
+  "name": "API Night Owls",
+  "course": {
+   "$oid": "dfd0ee74df0fcf37e7794138"
+  },
+  "owner": {
+   "$oid": "ea8cf361e506d4784caedb29"
+  },
+  "members": [
+   {
+    "$oid": "ea8cf361e506d4784caedb29"
+   },
+   {
+    "$oid": "ac1f0e925ecd0262a3c0d05b"
+   },
+   {
+    "$oid": "f365a00467c7b6fc09489c92"
+   }
+  ],
+  "maxMembers": 6,
+  "createdAt": {
+   "$date": "2026-11-25T09:00:00.000Z"
+  },
+  "updatedAt": {
+   "$date": "2026-11-25T09:00:00.000Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "68b16074aeef375a878c7f9d"
+  },
+  "name": "ML Exam Prep",
+  "course": {
+   "$oid": "d301d51c73d7f117bbbab5bd"
+  },
+  "owner": {
+   "$oid": "29ec438ba3b767df3d85022d"
+  },
+  "members": [
+   {
+    "$oid": "29ec438ba3b767df3d85022d"
+   },
+   {
+    "$oid": "aaf3ea906e6c25ced07ebc7a"
+   }
+  ],
+  "maxMembers": 5,
+  "createdAt": {
+   "$date": "2026-11-27T09:00:00.000Z"
+  },
+  "updatedAt": {
+   "$date": "2026-11-27T09:00:00.000Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "540c420d075119cfe49562b3"
+  },
+  "name": "Big Data Lab Partners",
+  "course": {
+   "$oid": "bccb6e8ee166c825c607f79d"
+  },
+  "owner": {
+   "$oid": "ff807a81a74554a6e8521b10"
+  },
+  "members": [
+   {
+    "$oid": "ff807a81a74554a6e8521b10"
+   }
+  ],
+  "maxMembers": 4,
+  "createdAt": {
+   "$date": "2026-11-30T09:00:00.000Z"
+  },
+  "updatedAt": {
+   "$date": "2026-11-30T09:00:00.000Z"
+  },
+  "__v": 0
+ }
+]

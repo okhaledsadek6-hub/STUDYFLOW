@@ -1,0 +1,686 @@
+[
+ {
+  "_id": {
+   "$oid": "f70df8d6abf63fd63f3370d2"
+  },
+  "user": {
+   "$oid": "ea8cf361e506d4784caedb29"
+  },
+  "course": {
+   "$oid": "dfd0ee74df0fcf37e7794138"
+  },
+  "status": "active",
+  "createdAt": {
+   "$date": "2026-10-26T09:00:00.000Z"
+  },
+  "updatedAt": {
+   "$date": "2026-10-26T09:00:00.000Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "738a27501f22755be6e58fd3"
+  },
+  "user": {
+   "$oid": "ea8cf361e506d4784caedb29"
+  },
+  "course": {
+   "$oid": "d301d51c73d7f117bbbab5bd"
+  },
+  "status": "active",
+  "createdAt": {
+   "$date": "2026-10-26T09:00:00.000Z"
+  },
+  "updatedAt": {
+   "$date": "2026-10-26T09:00:00.000Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "a93a3b58b89a6f43d22e4698"
+  },
+  "user": {
+   "$oid": "ea8cf361e506d4784caedb29"
+  },
+  "course": {
+   "$oid": "bccb6e8ee166c825c607f79d"
+  },
+  "status": "active",
+  "createdAt": {
+   "$date": "2026-10-26T09:00:00.000Z"
+  },
+  "updatedAt": {
+   "$date": "2026-10-26T09:00:00.000Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "2aceb2d0a5292f2a7801c0a5"
+  },
+  "user": {
+   "$oid": "ea8cf361e506d4784caedb29"
+  },
+  "course": {
+   "$oid": "af8acfa3a4d4ded10bca28d0"
+  },
+  "status": "active",
+  "createdAt": {
+   "$date": "2026-10-26T09:00:00.000Z"
+  },
+  "updatedAt": {
+   "$date": "2026-10-26T09:00:00.000Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "3dac87c0be34f839fbbb7984"
+  },
+  "user": {
+   "$oid": "ac1f0e925ecd0262a3c0d05b"
+  },
+  "course": {
+   "$oid": "dfd0ee74df0fcf37e7794138"
+  },
+  "status": "active",
+  "createdAt": {
+   "$date": "2026-10-26T09:00:00.000Z"
+  },
+  "updatedAt": {
+   "$date": "2026-10-26T09:00:00.000Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "99bc8f8144f951c36df2aa87"
+  },
+  "user": {
+   "$oid": "ac1f0e925ecd0262a3c0d05b"
+  },
+  "course": {
+   "$oid": "d301d51c73d7f117bbbab5bd"
+  },
+  "status": "active",
+  "createdAt": {
+   "$date": "2026-10-26T09:00:00.000Z"
+  },
+  "updatedAt": {
+   "$date": "2026-10-26T09:00:00.000Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "08a1eef363d6cd1977acad43"
+  },
+  "user": {
+   "$oid": "ac1f0e925ecd0262a3c0d05b"
+  },
+  "course": {
+   "$oid": "bccb6e8ee166c825c607f79d"
+  },
+  "status": "active",
+  "createdAt": {
+   "$date": "2026-10-26T09:00:00.000Z"
+  },
+  "updatedAt": {
+   "$date": "2026-10-26T09:00:00.000Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "e8b0d0a1c74be1a7d5953488"
+  },
+  "user": {
+   "$oid": "ac1f0e925ecd0262a3c0d05b"
+  },
+  "course": {
+   "$oid": "af8acfa3a4d4ded10bca28d0"
+  },
+  "status": "active",
+  "createdAt": {
+   "$date": "2026-10-26T09:00:00.000Z"
+  },
+  "updatedAt": {
+   "$date": "2026-10-26T09:00:00.000Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "f97e3e785ea81ea62f51e7e9"
+  },
+  "user": {
+   "$oid": "f365a00467c7b6fc09489c92"
+  },
+  "course": {
+   "$oid": "dfd0ee74df0fcf37e7794138"
+  },
+  "status": "active",
+  "createdAt": {
+   "$date": "2026-10-26T09:00:00.000Z"
+  },
+  "updatedAt": {
+   "$date": "2026-10-26T09:00:00.000Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "84b844cb99601a37304a57e5"
+  },
+  "user": {
+   "$oid": "f365a00467c7b6fc09489c92"
+  },
+  "course": {
+   "$oid": "d301d51c73d7f117bbbab5bd"
+  },
+  "status": "active",
+  "createdAt": {
+   "$date": "2026-10-26T09:00:00.000Z"
+  },
+  "updatedAt": {
+   "$date": "2026-10-26T09:00:00.000Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "717775807d1a6f72ab04baaa"
+  },
+  "user": {
+   "$oid": "f365a00467c7b6fc09489c92"
+  },
+  "course": {
+   "$oid": "bccb6e8ee166c825c607f79d"
+  },
+  "status": "active",
+  "createdAt": {
+   "$date": "2026-10-26T09:00:00.000Z"
+  },
+  "updatedAt": {
+   "$date": "2026-10-26T09:00:00.000Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "c15eba7ef47e5900792552fc"
+  },
+  "user": {
+   "$oid": "f365a00467c7b6fc09489c92"
+  },
+  "course": {
+   "$oid": "af8acfa3a4d4ded10bca28d0"
+  },
+  "status": "active",
+  "createdAt": {
+   "$date": "2026-10-26T09:00:00.000Z"
+  },
+  "updatedAt": {
+   "$date": "2026-10-26T09:00:00.000Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "884d90ef4ecf6d81454e9273"
+  },
+  "user": {
+   "$oid": "29ec438ba3b767df3d85022d"
+  },
+  "course": {
+   "$oid": "d301d51c73d7f117bbbab5bd"
+  },
+  "status": "active",
+  "createdAt": {
+   "$date": "2026-10-26T09:00:00.000Z"
+  },
+  "updatedAt": {
+   "$date": "2026-10-26T09:00:00.000Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "f2f9a16a39604cd141b7c532"
+  },
+  "user": {
+   "$oid": "29ec438ba3b767df3d85022d"
+  },
+  "course": {
+   "$oid": "bccb6e8ee166c825c607f79d"
+  },
+  "status": "active",
+  "createdAt": {
+   "$date": "2026-10-26T09:00:00.000Z"
+  },
+  "updatedAt": {
+   "$date": "2026-10-26T09:00:00.000Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "e97695352e508a7cf2405946"
+  },
+  "user": {
+   "$oid": "aaf3ea906e6c25ced07ebc7a"
+  },
+  "course": {
+   "$oid": "dfd0ee74df0fcf37e7794138"
+  },
+  "status": "active",
+  "createdAt": {
+   "$date": "2026-10-26T09:00:00.000Z"
+  },
+  "updatedAt": {
+   "$date": "2026-10-26T09:00:00.000Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "dd1183fd63ad0b3bcff35b16"
+  },
+  "user": {
+   "$oid": "aaf3ea906e6c25ced07ebc7a"
+  },
+  "course": {
+   "$oid": "d301d51c73d7f117bbbab5bd"
+  },
+  "status": "active",
+  "createdAt": {
+   "$date": "2026-10-26T09:00:00.000Z"
+  },
+  "updatedAt": {
+   "$date": "2026-10-26T09:00:00.000Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "4a97bacf860c0d243f1873ad"
+  },
+  "user": {
+   "$oid": "aaf3ea906e6c25ced07ebc7a"
+  },
+  "course": {
+   "$oid": "af8acfa3a4d4ded10bca28d0"
+  },
+  "status": "active",
+  "createdAt": {
+   "$date": "2026-10-26T09:00:00.000Z"
+  },
+  "updatedAt": {
+   "$date": "2026-10-26T09:00:00.000Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "df76dfa0453d763bacac9c32"
+  },
+  "user": {
+   "$oid": "ff807a81a74554a6e8521b10"
+  },
+  "course": {
+   "$oid": "dfd0ee74df0fcf37e7794138"
+  },
+  "status": "active",
+  "createdAt": {
+   "$date": "2026-10-26T09:00:00.000Z"
+  },
+  "updatedAt": {
+   "$date": "2026-10-26T09:00:00.000Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "209813348d702cc4301c1c39"
+  },
+  "user": {
+   "$oid": "ff807a81a74554a6e8521b10"
+  },
+  "course": {
+   "$oid": "bccb6e8ee166c825c607f79d"
+  },
+  "status": "active",
+  "createdAt": {
+   "$date": "2026-10-26T09:00:00.000Z"
+  },
+  "updatedAt": {
+   "$date": "2026-10-26T09:00:00.000Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "70ca7cc695d9338f1b70bb80"
+  },
+  "user": {
+   "$oid": "ff807a81a74554a6e8521b10"
+  },
+  "course": {
+   "$oid": "af8acfa3a4d4ded10bca28d0"
+  },
+  "status": "active",
+  "createdAt": {
+   "$date": "2026-10-26T09:00:00.000Z"
+  },
+  "updatedAt": {
+   "$date": "2026-10-26T09:00:00.000Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "7494d9848f35234b6693c09e"
+  },
+  "user": {
+   "$oid": "f35a5a250c53083c89f80886"
+  },
+  "course": {
+   "$oid": "d301d51c73d7f117bbbab5bd"
+  },
+  "status": "active",
+  "createdAt": {
+   "$date": "2026-10-26T09:00:00.000Z"
+  },
+  "updatedAt": {
+   "$date": "2026-10-26T09:00:00.000Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "5782469746ae753074310e2c"
+  },
+  "user": {
+   "$oid": "f35a5a250c53083c89f80886"
+  },
+  "course": {
+   "$oid": "bccb6e8ee166c825c607f79d"
+  },
+  "status": "active",
+  "createdAt": {
+   "$date": "2026-10-26T09:00:00.000Z"
+  },
+  "updatedAt": {
+   "$date": "2026-10-26T09:00:00.000Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "bfba5219705d317905c18c42"
+  },
+  "user": {
+   "$oid": "4d97989a52fe4670c822e7a1"
+  },
+  "course": {
+   "$oid": "dfd0ee74df0fcf37e7794138"
+  },
+  "status": "active",
+  "createdAt": {
+   "$date": "2026-10-26T09:00:00.000Z"
+  },
+  "updatedAt": {
+   "$date": "2026-10-26T09:00:00.000Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "aefda14b89ce67a9abba16b5"
+  },
+  "user": {
+   "$oid": "4d97989a52fe4670c822e7a1"
+  },
+  "course": {
+   "$oid": "d301d51c73d7f117bbbab5bd"
+  },
+  "status": "active",
+  "createdAt": {
+   "$date": "2026-10-26T09:00:00.000Z"
+  },
+  "updatedAt": {
+   "$date": "2026-10-26T09:00:00.000Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "71f6a3a9cf7a9cfb15500138"
+  },
+  "user": {
+   "$oid": "4d97989a52fe4670c822e7a1"
+  },
+  "course": {
+   "$oid": "af8acfa3a4d4ded10bca28d0"
+  },
+  "status": "active",
+  "createdAt": {
+   "$date": "2026-10-26T09:00:00.000Z"
+  },
+  "updatedAt": {
+   "$date": "2026-10-26T09:00:00.000Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "21e4d52ace6017e2280071ec"
+  },
+  "user": {
+   "$oid": "771dd9903b2e55b2e7d054cd"
+  },
+  "course": {
+   "$oid": "dfd0ee74df0fcf37e7794138"
+  },
+  "status": "active",
+  "createdAt": {
+   "$date": "2026-10-26T09:00:00.000Z"
+  },
+  "updatedAt": {
+   "$date": "2026-10-26T09:00:00.000Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "2569305dc99f1f7602257fc3"
+  },
+  "user": {
+   "$oid": "771dd9903b2e55b2e7d054cd"
+  },
+  "course": {
+   "$oid": "bccb6e8ee166c825c607f79d"
+  },
+  "status": "active",
+  "createdAt": {
+   "$date": "2026-10-26T09:00:00.000Z"
+  },
+  "updatedAt": {
+   "$date": "2026-10-26T09:00:00.000Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "f5495b3393de07615ae82bfb"
+  },
+  "user": {
+   "$oid": "771dd9903b2e55b2e7d054cd"
+  },
+  "course": {
+   "$oid": "af8acfa3a4d4ded10bca28d0"
+  },
+  "status": "active",
+  "createdAt": {
+   "$date": "2026-10-26T09:00:00.000Z"
+  },
+  "updatedAt": {
+   "$date": "2026-10-26T09:00:00.000Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "ce0ea86621dda7d99774e819"
+  },
+  "user": {
+   "$oid": "8d26be048e347b24aabf0a5a"
+  },
+  "course": {
+   "$oid": "d301d51c73d7f117bbbab5bd"
+  },
+  "status": "active",
+  "createdAt": {
+   "$date": "2026-10-26T09:00:00.000Z"
+  },
+  "updatedAt": {
+   "$date": "2026-10-26T09:00:00.000Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "721b26dd0800a8a8fb2180e0"
+  },
+  "user": {
+   "$oid": "8d26be048e347b24aabf0a5a"
+  },
+  "course": {
+   "$oid": "bccb6e8ee166c825c607f79d"
+  },
+  "status": "active",
+  "createdAt": {
+   "$date": "2026-10-26T09:00:00.000Z"
+  },
+  "updatedAt": {
+   "$date": "2026-10-26T09:00:00.000Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "453471555aec3596142c892a"
+  },
+  "user": {
+   "$oid": "2903f561141dce78562f864f"
+  },
+  "course": {
+   "$oid": "dfd0ee74df0fcf37e7794138"
+  },
+  "status": "active",
+  "createdAt": {
+   "$date": "2026-10-26T09:00:00.000Z"
+  },
+  "updatedAt": {
+   "$date": "2026-10-26T09:00:00.000Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "94f9c62f5c9e6efecadeab55"
+  },
+  "user": {
+   "$oid": "2903f561141dce78562f864f"
+  },
+  "course": {
+   "$oid": "d301d51c73d7f117bbbab5bd"
+  },
+  "status": "active",
+  "createdAt": {
+   "$date": "2026-10-26T09:00:00.000Z"
+  },
+  "updatedAt": {
+   "$date": "2026-10-26T09:00:00.000Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "b6109698e34f5d5665e8afbc"
+  },
+  "user": {
+   "$oid": "2903f561141dce78562f864f"
+  },
+  "course": {
+   "$oid": "af8acfa3a4d4ded10bca28d0"
+  },
+  "status": "active",
+  "createdAt": {
+   "$date": "2026-10-26T09:00:00.000Z"
+  },
+  "updatedAt": {
+   "$date": "2026-10-26T09:00:00.000Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "11a9caa5846026574ec55389"
+  },
+  "user": {
+   "$oid": "7ca25de9b5fbec313e718881"
+  },
+  "course": {
+   "$oid": "dfd0ee74df0fcf37e7794138"
+  },
+  "status": "active",
+  "createdAt": {
+   "$date": "2026-10-26T09:00:00.000Z"
+  },
+  "updatedAt": {
+   "$date": "2026-10-26T09:00:00.000Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "23d38493495e36f719dd1a44"
+  },
+  "user": {
+   "$oid": "7ca25de9b5fbec313e718881"
+  },
+  "course": {
+   "$oid": "bccb6e8ee166c825c607f79d"
+  },
+  "status": "active",
+  "createdAt": {
+   "$date": "2026-10-26T09:00:00.000Z"
+  },
+  "updatedAt": {
+   "$date": "2026-10-26T09:00:00.000Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "499e2819ef4d3b82acae0ecb"
+  },
+  "user": {
+   "$oid": "7ca25de9b5fbec313e718881"
+  },
+  "course": {
+   "$oid": "af8acfa3a4d4ded10bca28d0"
+  },
+  "status": "active",
+  "createdAt": {
+   "$date": "2026-10-26T09:00:00.000Z"
+  },
+  "updatedAt": {
+   "$date": "2026-10-26T09:00:00.000Z"
+  },
+  "__v": 0
+ }
+]

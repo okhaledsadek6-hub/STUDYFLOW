@@ -1,0 +1,2402 @@
+[
+ {
+  "_id": {
+   "$oid": "3b48bbfc184c90a824a59afa"
+  },
+  "assignment": {
+   "$oid": "280f3048101ed194c77a4b82"
+  },
+  "course": {
+   "$oid": "dfd0ee74df0fcf37e7794138"
+  },
+  "student": {
+   "$oid": "ac1f0e925ecd0262a3c0d05b"
+  },
+  "text": "Submission by Mona Adel for Project proposal.",
+  "late": true,
+  "status": "graded",
+  "submittedAt": {
+   "$date": "2026-11-15T10:00:00.000Z"
+  },
+  "createdAt": {
+   "$date": "2026-11-15T10:00:00.000Z"
+  },
+  "updatedAt": {
+   "$date": "2026-11-15T10:00:00.000Z"
+  },
+  "__v": 0,
+  "score": 68,
+  "feedback": "Good effort, see comments in class.",
+  "gradedBy": {
+   "$oid": "9dfffe450852c20c8876f6e5"
+  },
+  "gradedAt": {
+   "$date": "2026-11-16T09:00:00.000Z"
+  }
+ },
+ {
+  "_id": {
+   "$oid": "473f1f63aba30c84f6f8a0ae"
+  },
+  "assignment": {
+   "$oid": "280f3048101ed194c77a4b82"
+  },
+  "course": {
+   "$oid": "dfd0ee74df0fcf37e7794138"
+  },
+  "student": {
+   "$oid": "f365a00467c7b6fc09489c92"
+  },
+  "text": "Submission by Youssef Ali for Project proposal.",
+  "late": false,
+  "status": "graded",
+  "submittedAt": {
+   "$date": "2026-11-15T03:00:00.000Z"
+  },
+  "createdAt": {
+   "$date": "2026-11-15T03:00:00.000Z"
+  },
+  "updatedAt": {
+   "$date": "2026-11-15T03:00:00.000Z"
+  },
+  "__v": 0,
+  "score": 81,
+  "feedback": "Excellent work.",
+  "gradedBy": {
+   "$oid": "9dfffe450852c20c8876f6e5"
+  },
+  "gradedAt": {
+   "$date": "2026-11-16T09:00:00.000Z"
+  }
+ },
+ {
+  "_id": {
+   "$oid": "c8f0f4715cfbd5d7227d1739"
+  },
+  "assignment": {
+   "$oid": "280f3048101ed194c77a4b82"
+  },
+  "course": {
+   "$oid": "dfd0ee74df0fcf37e7794138"
+  },
+  "student": {
+   "$oid": "aaf3ea906e6c25ced07ebc7a"
+  },
+  "text": "Submission by Karim Fathy for Project proposal.",
+  "late": false,
+  "status": "graded",
+  "submittedAt": {
+   "$date": "2026-11-14T13:00:00.000Z"
+  },
+  "createdAt": {
+   "$date": "2026-11-14T13:00:00.000Z"
+  },
+  "updatedAt": {
+   "$date": "2026-11-14T13:00:00.000Z"
+  },
+  "__v": 0,
+  "score": 62,
+  "feedback": "Good effort, see comments in class.",
+  "gradedBy": {
+   "$oid": "9dfffe450852c20c8876f6e5"
+  },
+  "gradedAt": {
+   "$date": "2026-11-16T09:00:00.000Z"
+  }
+ },
+ {
+  "_id": {
+   "$oid": "0ef08a3c0eb0d616b77102b5"
+  },
+  "assignment": {
+   "$oid": "280f3048101ed194c77a4b82"
+  },
+  "course": {
+   "$oid": "dfd0ee74df0fcf37e7794138"
+  },
+  "student": {
+   "$oid": "4d97989a52fe4670c822e7a1"
+  },
+  "text": "Submission by Hana Ibrahim for Project proposal.",
+  "late": false,
+  "status": "graded",
+  "submittedAt": {
+   "$date": "2026-11-15T08:00:00.000Z"
+  },
+  "createdAt": {
+   "$date": "2026-11-15T08:00:00.000Z"
+  },
+  "updatedAt": {
+   "$date": "2026-11-15T08:00:00.000Z"
+  },
+  "__v": 0,
+  "score": 56,
+  "feedback": "Good effort, see comments in class.",
+  "gradedBy": {
+   "$oid": "9dfffe450852c20c8876f6e5"
+  },
+  "gradedAt": {
+   "$date": "2026-11-16T09:00:00.000Z"
+  }
+ },
+ {
+  "_id": {
+   "$oid": "802f2c4a5a42385a347f0762"
+  },
+  "assignment": {
+   "$oid": "280f3048101ed194c77a4b82"
+  },
+  "course": {
+   "$oid": "dfd0ee74df0fcf37e7794138"
+  },
+  "student": {
+   "$oid": "771dd9903b2e55b2e7d054cd"
+  },
+  "text": "Submission by Ziad Mahmoud for Project proposal.",
+  "late": false,
+  "status": "graded",
+  "submittedAt": {
+   "$date": "2026-11-15T01:00:00.000Z"
+  },
+  "createdAt": {
+   "$date": "2026-11-15T01:00:00.000Z"
+  },
+  "updatedAt": {
+   "$date": "2026-11-15T01:00:00.000Z"
+  },
+  "__v": 0,
+  "score": 69,
+  "feedback": "Good effort, see comments in class.",
+  "gradedBy": {
+   "$oid": "9dfffe450852c20c8876f6e5"
+  },
+  "gradedAt": {
+   "$date": "2026-11-16T09:00:00.000Z"
+  }
+ },
+ {
+  "_id": {
+   "$oid": "2451bc59537b633f953077f9"
+  },
+  "assignment": {
+   "$oid": "280f3048101ed194c77a4b82"
+  },
+  "course": {
+   "$oid": "dfd0ee74df0fcf37e7794138"
+  },
+  "student": {
+   "$oid": "7ca25de9b5fbec313e718881"
+  },
+  "text": "Submission by Tamer Gamal for Project proposal.",
+  "late": false,
+  "status": "graded",
+  "submittedAt": {
+   "$date": "2026-11-14T04:00:00.000Z"
+  },
+  "createdAt": {
+   "$date": "2026-11-14T04:00:00.000Z"
+  },
+  "updatedAt": {
+   "$date": "2026-11-14T04:00:00.000Z"
+  },
+  "__v": 0,
+  "score": 63,
+  "feedback": "Good effort, see comments in class.",
+  "gradedBy": {
+   "$oid": "9dfffe450852c20c8876f6e5"
+  },
+  "gradedAt": {
+   "$date": "2026-11-16T09:00:00.000Z"
+  }
+ },
+ {
+  "_id": {
+   "$oid": "22866cb836de88fecfc5c042"
+  },
+  "assignment": {
+   "$oid": "122959e45aedd4e55e431363"
+  },
+  "course": {
+   "$oid": "dfd0ee74df0fcf37e7794138"
+  },
+  "student": {
+   "$oid": "ea8cf361e506d4784caedb29"
+  },
+  "text": "Submission by Student One for Midterm lab.",
+  "late": true,
+  "status": "graded",
+  "submittedAt": {
+   "$date": "2026-11-28T14:00:00.000Z"
+  },
+  "createdAt": {
+   "$date": "2026-11-28T14:00:00.000Z"
+  },
+  "updatedAt": {
+   "$date": "2026-11-28T14:00:00.000Z"
+  },
+  "__v": 0,
+  "score": 31,
+  "feedback": "Good effort, see comments in class.",
+  "gradedBy": {
+   "$oid": "9dfffe450852c20c8876f6e5"
+  },
+  "gradedAt": {
+   "$date": "2026-11-29T09:00:00.000Z"
+  }
+ },
+ {
+  "_id": {
+   "$oid": "c109286d4e5611b378764490"
+  },
+  "assignment": {
+   "$oid": "122959e45aedd4e55e431363"
+  },
+  "course": {
+   "$oid": "dfd0ee74df0fcf37e7794138"
+  },
+  "student": {
+   "$oid": "ac1f0e925ecd0262a3c0d05b"
+  },
+  "text": "Submission by Mona Adel for Midterm lab.",
+  "late": false,
+  "status": "graded",
+  "submittedAt": {
+   "$date": "2026-11-28T07:00:00.000Z"
+  },
+  "createdAt": {
+   "$date": "2026-11-28T07:00:00.000Z"
+  },
+  "updatedAt": {
+   "$date": "2026-11-28T07:00:00.000Z"
+  },
+  "__v": 0,
+  "score": 38,
+  "feedback": "Good effort, see comments in class.",
+  "gradedBy": {
+   "$oid": "9dfffe450852c20c8876f6e5"
+  },
+  "gradedAt": {
+   "$date": "2026-11-29T09:00:00.000Z"
+  }
+ },
+ {
+  "_id": {
+   "$oid": "06b2ebe2d1138d0906dc2d60"
+  },
+  "assignment": {
+   "$oid": "122959e45aedd4e55e431363"
+  },
+  "course": {
+   "$oid": "dfd0ee74df0fcf37e7794138"
+  },
+  "student": {
+   "$oid": "f365a00467c7b6fc09489c92"
+  },
+  "text": "Submission by Youssef Ali for Midterm lab.",
+  "late": false,
+  "status": "graded",
+  "submittedAt": {
+   "$date": "2026-11-28T00:00:00.000Z"
+  },
+  "createdAt": {
+   "$date": "2026-11-28T00:00:00.000Z"
+  },
+  "updatedAt": {
+   "$date": "2026-11-28T00:00:00.000Z"
+  },
+  "__v": 0,
+  "score": 44,
+  "feedback": "Excellent work.",
+  "gradedBy": {
+   "$oid": "9dfffe450852c20c8876f6e5"
+  },
+  "gradedAt": {
+   "$date": "2026-11-29T09:00:00.000Z"
+  }
+ },
+ {
+  "_id": {
+   "$oid": "48590b7011f9f7788e68cc75"
+  },
+  "assignment": {
+   "$oid": "122959e45aedd4e55e431363"
+  },
+  "course": {
+   "$oid": "dfd0ee74df0fcf37e7794138"
+  },
+  "student": {
+   "$oid": "ff807a81a74554a6e8521b10"
+  },
+  "text": "Submission by Laila Mostafa for Midterm lab.",
+  "late": false,
+  "status": "graded",
+  "submittedAt": {
+   "$date": "2026-11-27T03:00:00.000Z"
+  },
+  "createdAt": {
+   "$date": "2026-11-27T03:00:00.000Z"
+  },
+  "updatedAt": {
+   "$date": "2026-11-27T03:00:00.000Z"
+  },
+  "__v": 0,
+  "score": 41,
+  "feedback": "Excellent work.",
+  "gradedBy": {
+   "$oid": "9dfffe450852c20c8876f6e5"
+  },
+  "gradedAt": {
+   "$date": "2026-11-29T09:00:00.000Z"
+  }
+ },
+ {
+  "_id": {
+   "$oid": "f12d6b02921e349dd8853d11"
+  },
+  "assignment": {
+   "$oid": "122959e45aedd4e55e431363"
+  },
+  "course": {
+   "$oid": "dfd0ee74df0fcf37e7794138"
+  },
+  "student": {
+   "$oid": "4d97989a52fe4670c822e7a1"
+  },
+  "text": "Submission by Hana Ibrahim for Midterm lab.",
+  "late": false,
+  "status": "graded",
+  "submittedAt": {
+   "$date": "2026-11-28T05:00:00.000Z"
+  },
+  "createdAt": {
+   "$date": "2026-11-28T05:00:00.000Z"
+  },
+  "updatedAt": {
+   "$date": "2026-11-28T05:00:00.000Z"
+  },
+  "__v": 0,
+  "score": 32,
+  "feedback": "Good effort, see comments in class.",
+  "gradedBy": {
+   "$oid": "9dfffe450852c20c8876f6e5"
+  },
+  "gradedAt": {
+   "$date": "2026-11-29T09:00:00.000Z"
+  }
+ },
+ {
+  "_id": {
+   "$oid": "988e59c84d348c4b346db26b"
+  },
+  "assignment": {
+   "$oid": "122959e45aedd4e55e431363"
+  },
+  "course": {
+   "$oid": "dfd0ee74df0fcf37e7794138"
+  },
+  "student": {
+   "$oid": "771dd9903b2e55b2e7d054cd"
+  },
+  "text": "Submission by Ziad Mahmoud for Midterm lab.",
+  "late": false,
+  "status": "graded",
+  "submittedAt": {
+   "$date": "2026-11-27T22:00:00.000Z"
+  },
+  "createdAt": {
+   "$date": "2026-11-27T22:00:00.000Z"
+  },
+  "updatedAt": {
+   "$date": "2026-11-27T22:00:00.000Z"
+  },
+  "__v": 0,
+  "score": 38,
+  "feedback": "Good effort, see comments in class.",
+  "gradedBy": {
+   "$oid": "9dfffe450852c20c8876f6e5"
+  },
+  "gradedAt": {
+   "$date": "2026-11-29T09:00:00.000Z"
+  }
+ },
+ {
+  "_id": {
+   "$oid": "1c77fa44fde677879b00860a"
+  },
+  "assignment": {
+   "$oid": "122959e45aedd4e55e431363"
+  },
+  "course": {
+   "$oid": "dfd0ee74df0fcf37e7794138"
+  },
+  "student": {
+   "$oid": "2903f561141dce78562f864f"
+  },
+  "text": "Submission by Mariam Fouad for Midterm lab.",
+  "late": false,
+  "status": "graded",
+  "submittedAt": {
+   "$date": "2026-11-27T08:00:00.000Z"
+  },
+  "createdAt": {
+   "$date": "2026-11-27T08:00:00.000Z"
+  },
+  "updatedAt": {
+   "$date": "2026-11-27T08:00:00.000Z"
+  },
+  "__v": 0,
+  "score": 28,
+  "feedback": "Good effort, see comments in class.",
+  "gradedBy": {
+   "$oid": "9dfffe450852c20c8876f6e5"
+  },
+  "gradedAt": {
+   "$date": "2026-11-29T09:00:00.000Z"
+  }
+ },
+ {
+  "_id": {
+   "$oid": "23e7a1b2ea573fc93c1e44d3"
+  },
+  "assignment": {
+   "$oid": "122959e45aedd4e55e431363"
+  },
+  "course": {
+   "$oid": "dfd0ee74df0fcf37e7794138"
+  },
+  "student": {
+   "$oid": "7ca25de9b5fbec313e718881"
+  },
+  "text": "Submission by Tamer Gamal for Midterm lab.",
+  "late": true,
+  "status": "graded",
+  "submittedAt": {
+   "$date": "2026-11-28T17:00:00.000Z"
+  },
+  "createdAt": {
+   "$date": "2026-11-28T17:00:00.000Z"
+  },
+  "updatedAt": {
+   "$date": "2026-11-28T17:00:00.000Z"
+  },
+  "__v": 0,
+  "score": 35,
+  "feedback": "Good effort, see comments in class.",
+  "gradedBy": {
+   "$oid": "9dfffe450852c20c8876f6e5"
+  },
+  "gradedAt": {
+   "$date": "2026-11-29T09:00:00.000Z"
+  }
+ },
+ {
+  "_id": {
+   "$oid": "e259ef217a688a0bb3b45d83"
+  },
+  "assignment": {
+   "$oid": "a717bf08655f000d35936201"
+  },
+  "course": {
+   "$oid": "dfd0ee74df0fcf37e7794138"
+  },
+  "student": {
+   "$oid": "ea8cf361e506d4784caedb29"
+  },
+  "text": "Submission by Student One for Peer review report.",
+  "late": true,
+  "status": "submitted",
+  "submittedAt": {
+   "$date": "2026-12-06T11:00:00.000Z"
+  },
+  "createdAt": {
+   "$date": "2026-12-06T11:00:00.000Z"
+  },
+  "updatedAt": {
+   "$date": "2026-12-06T11:00:00.000Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "eef96d67f4d951ca652dad0d"
+  },
+  "assignment": {
+   "$oid": "a717bf08655f000d35936201"
+  },
+  "course": {
+   "$oid": "dfd0ee74df0fcf37e7794138"
+  },
+  "student": {
+   "$oid": "ac1f0e925ecd0262a3c0d05b"
+  },
+  "text": "Submission by Mona Adel for Peer review report.",
+  "late": false,
+  "status": "submitted",
+  "submittedAt": {
+   "$date": "2026-12-06T04:00:00.000Z"
+  },
+  "createdAt": {
+   "$date": "2026-12-06T04:00:00.000Z"
+  },
+  "updatedAt": {
+   "$date": "2026-12-06T04:00:00.000Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "60eddd6195b05b3840d21c75"
+  },
+  "assignment": {
+   "$oid": "a717bf08655f000d35936201"
+  },
+  "course": {
+   "$oid": "dfd0ee74df0fcf37e7794138"
+  },
+  "student": {
+   "$oid": "f365a00467c7b6fc09489c92"
+  },
+  "text": "Submission by Youssef Ali for Peer review report.",
+  "late": false,
+  "status": "submitted",
+  "submittedAt": {
+   "$date": "2026-12-05T21:00:00.000Z"
+  },
+  "createdAt": {
+   "$date": "2026-12-05T21:00:00.000Z"
+  },
+  "updatedAt": {
+   "$date": "2026-12-05T21:00:00.000Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "6a7635da4ca34a4392fd81a0"
+  },
+  "assignment": {
+   "$oid": "a717bf08655f000d35936201"
+  },
+  "course": {
+   "$oid": "dfd0ee74df0fcf37e7794138"
+  },
+  "student": {
+   "$oid": "aaf3ea906e6c25ced07ebc7a"
+  },
+  "text": "Submission by Karim Fathy for Peer review report.",
+  "late": false,
+  "status": "submitted",
+  "submittedAt": {
+   "$date": "2026-12-05T07:00:00.000Z"
+  },
+  "createdAt": {
+   "$date": "2026-12-05T07:00:00.000Z"
+  },
+  "updatedAt": {
+   "$date": "2026-12-05T07:00:00.000Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "45c0ec56db3cf0eff248d9f9"
+  },
+  "assignment": {
+   "$oid": "a717bf08655f000d35936201"
+  },
+  "course": {
+   "$oid": "dfd0ee74df0fcf37e7794138"
+  },
+  "student": {
+   "$oid": "ff807a81a74554a6e8521b10"
+  },
+  "text": "Submission by Laila Mostafa for Peer review report.",
+  "late": true,
+  "status": "submitted",
+  "submittedAt": {
+   "$date": "2026-12-06T16:00:00.000Z"
+  },
+  "createdAt": {
+   "$date": "2026-12-06T16:00:00.000Z"
+  },
+  "updatedAt": {
+   "$date": "2026-12-06T16:00:00.000Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "f0d79b4797e7d40f7b84d2c8"
+  },
+  "assignment": {
+   "$oid": "a717bf08655f000d35936201"
+  },
+  "course": {
+   "$oid": "dfd0ee74df0fcf37e7794138"
+  },
+  "student": {
+   "$oid": "4d97989a52fe4670c822e7a1"
+  },
+  "text": "Submission by Hana Ibrahim for Peer review report.",
+  "late": false,
+  "status": "submitted",
+  "submittedAt": {
+   "$date": "2026-12-06T02:00:00.000Z"
+  },
+  "createdAt": {
+   "$date": "2026-12-06T02:00:00.000Z"
+  },
+  "updatedAt": {
+   "$date": "2026-12-06T02:00:00.000Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "abdd24f67f36f034492729b9"
+  },
+  "assignment": {
+   "$oid": "a717bf08655f000d35936201"
+  },
+  "course": {
+   "$oid": "dfd0ee74df0fcf37e7794138"
+  },
+  "student": {
+   "$oid": "2903f561141dce78562f864f"
+  },
+  "text": "Submission by Mariam Fouad for Peer review report.",
+  "late": false,
+  "status": "submitted",
+  "submittedAt": {
+   "$date": "2026-12-05T05:00:00.000Z"
+  },
+  "createdAt": {
+   "$date": "2026-12-05T05:00:00.000Z"
+  },
+  "updatedAt": {
+   "$date": "2026-12-05T05:00:00.000Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "01f4bda6e695c04f36fb4317"
+  },
+  "assignment": {
+   "$oid": "a717bf08655f000d35936201"
+  },
+  "course": {
+   "$oid": "dfd0ee74df0fcf37e7794138"
+  },
+  "student": {
+   "$oid": "7ca25de9b5fbec313e718881"
+  },
+  "text": "Submission by Tamer Gamal for Peer review report.",
+  "late": true,
+  "status": "submitted",
+  "submittedAt": {
+   "$date": "2026-12-06T14:00:00.000Z"
+  },
+  "createdAt": {
+   "$date": "2026-12-06T14:00:00.000Z"
+  },
+  "updatedAt": {
+   "$date": "2026-12-06T14:00:00.000Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "21baecc66ddbe23075e66d09"
+  },
+  "assignment": {
+   "$oid": "faf12ff332e00a5ebb12972c"
+  },
+  "course": {
+   "$oid": "d301d51c73d7f117bbbab5bd"
+  },
+  "student": {
+   "$oid": "ea8cf361e506d4784caedb29"
+  },
+  "text": "Submission by Student One for Project proposal.",
+  "late": false,
+  "status": "graded",
+  "submittedAt": {
+   "$date": "2026-11-16T05:00:00.000Z"
+  },
+  "createdAt": {
+   "$date": "2026-11-16T05:00:00.000Z"
+  },
+  "updatedAt": {
+   "$date": "2026-11-16T05:00:00.000Z"
+  },
+  "__v": 0,
+  "score": 83,
+  "feedback": "Excellent work.",
+  "gradedBy": {
+   "$oid": "9dfffe450852c20c8876f6e5"
+  },
+  "gradedAt": {
+   "$date": "2026-11-17T09:00:00.000Z"
+  }
+ },
+ {
+  "_id": {
+   "$oid": "a9608766577161bdd14fd910"
+  },
+  "assignment": {
+   "$oid": "faf12ff332e00a5ebb12972c"
+  },
+  "course": {
+   "$oid": "d301d51c73d7f117bbbab5bd"
+  },
+  "student": {
+   "$oid": "f365a00467c7b6fc09489c92"
+  },
+  "text": "Submission by Youssef Ali for Project proposal.",
+  "late": false,
+  "status": "graded",
+  "submittedAt": {
+   "$date": "2026-11-15T15:00:00.000Z"
+  },
+  "createdAt": {
+   "$date": "2026-11-15T15:00:00.000Z"
+  },
+  "updatedAt": {
+   "$date": "2026-11-15T15:00:00.000Z"
+  },
+  "__v": 0,
+  "score": 64,
+  "feedback": "Good effort, see comments in class.",
+  "gradedBy": {
+   "$oid": "9dfffe450852c20c8876f6e5"
+  },
+  "gradedAt": {
+   "$date": "2026-11-17T09:00:00.000Z"
+  }
+ },
+ {
+  "_id": {
+   "$oid": "2c1329d0f408738d4b1b20db"
+  },
+  "assignment": {
+   "$oid": "faf12ff332e00a5ebb12972c"
+  },
+  "course": {
+   "$oid": "d301d51c73d7f117bbbab5bd"
+  },
+  "student": {
+   "$oid": "29ec438ba3b767df3d85022d"
+  },
+  "text": "Submission by Nour Samir for Project proposal.",
+  "late": false,
+  "status": "graded",
+  "submittedAt": {
+   "$date": "2026-11-15T08:00:00.000Z"
+  },
+  "createdAt": {
+   "$date": "2026-11-15T08:00:00.000Z"
+  },
+  "updatedAt": {
+   "$date": "2026-11-15T08:00:00.000Z"
+  },
+  "__v": 0,
+  "score": 77,
+  "feedback": "Good effort, see comments in class.",
+  "gradedBy": {
+   "$oid": "9dfffe450852c20c8876f6e5"
+  },
+  "gradedAt": {
+   "$date": "2026-11-17T09:00:00.000Z"
+  }
+ },
+ {
+  "_id": {
+   "$oid": "48836d5d30a2a40cc60c9916"
+  },
+  "assignment": {
+   "$oid": "faf12ff332e00a5ebb12972c"
+  },
+  "course": {
+   "$oid": "d301d51c73d7f117bbbab5bd"
+  },
+  "student": {
+   "$oid": "aaf3ea906e6c25ced07ebc7a"
+  },
+  "text": "Submission by Karim Fathy for Project proposal.",
+  "late": true,
+  "status": "graded",
+  "submittedAt": {
+   "$date": "2026-11-16T17:00:00.000Z"
+  },
+  "createdAt": {
+   "$date": "2026-11-16T17:00:00.000Z"
+  },
+  "updatedAt": {
+   "$date": "2026-11-16T17:00:00.000Z"
+  },
+  "__v": 0,
+  "score": 90,
+  "feedback": "Excellent work.",
+  "gradedBy": {
+   "$oid": "9dfffe450852c20c8876f6e5"
+  },
+  "gradedAt": {
+   "$date": "2026-11-17T09:00:00.000Z"
+  }
+ },
+ {
+  "_id": {
+   "$oid": "5ecae531e07c5ff6d0f5973d"
+  },
+  "assignment": {
+   "$oid": "faf12ff332e00a5ebb12972c"
+  },
+  "course": {
+   "$oid": "d301d51c73d7f117bbbab5bd"
+  },
+  "student": {
+   "$oid": "4d97989a52fe4670c822e7a1"
+  },
+  "text": "Submission by Hana Ibrahim for Project proposal.",
+  "late": false,
+  "status": "graded",
+  "submittedAt": {
+   "$date": "2026-11-15T20:00:00.000Z"
+  },
+  "createdAt": {
+   "$date": "2026-11-15T20:00:00.000Z"
+  },
+  "updatedAt": {
+   "$date": "2026-11-15T20:00:00.000Z"
+  },
+  "__v": 0,
+  "score": 84,
+  "feedback": "Excellent work.",
+  "gradedBy": {
+   "$oid": "9dfffe450852c20c8876f6e5"
+  },
+  "gradedAt": {
+   "$date": "2026-11-17T09:00:00.000Z"
+  }
+ },
+ {
+  "_id": {
+   "$oid": "f9484148b6a9709a31e90454"
+  },
+  "assignment": {
+   "$oid": "faf12ff332e00a5ebb12972c"
+  },
+  "course": {
+   "$oid": "d301d51c73d7f117bbbab5bd"
+  },
+  "student": {
+   "$oid": "8d26be048e347b24aabf0a5a"
+  },
+  "text": "Submission by Salma Nabil for Project proposal.",
+  "late": false,
+  "status": "graded",
+  "submittedAt": {
+   "$date": "2026-11-15T06:00:00.000Z"
+  },
+  "createdAt": {
+   "$date": "2026-11-15T06:00:00.000Z"
+  },
+  "updatedAt": {
+   "$date": "2026-11-15T06:00:00.000Z"
+  },
+  "__v": 0,
+  "score": 65,
+  "feedback": "Good effort, see comments in class.",
+  "gradedBy": {
+   "$oid": "9dfffe450852c20c8876f6e5"
+  },
+  "gradedAt": {
+   "$date": "2026-11-17T09:00:00.000Z"
+  }
+ },
+ {
+  "_id": {
+   "$oid": "abd74932e9fab01dfba9659b"
+  },
+  "assignment": {
+   "$oid": "faf12ff332e00a5ebb12972c"
+  },
+  "course": {
+   "$oid": "d301d51c73d7f117bbbab5bd"
+  },
+  "student": {
+   "$oid": "2903f561141dce78562f864f"
+  },
+  "text": "Submission by Mariam Fouad for Project proposal.",
+  "late": true,
+  "status": "graded",
+  "submittedAt": {
+   "$date": "2026-11-16T15:00:00.000Z"
+  },
+  "createdAt": {
+   "$date": "2026-11-16T15:00:00.000Z"
+  },
+  "updatedAt": {
+   "$date": "2026-11-16T15:00:00.000Z"
+  },
+  "__v": 0,
+  "score": 78,
+  "feedback": "Good effort, see comments in class.",
+  "gradedBy": {
+   "$oid": "9dfffe450852c20c8876f6e5"
+  },
+  "gradedAt": {
+   "$date": "2026-11-17T09:00:00.000Z"
+  }
+ },
+ {
+  "_id": {
+   "$oid": "bbd1e9a9656b923505580ace"
+  },
+  "assignment": {
+   "$oid": "8147081e0ef4b793b96bd25b"
+  },
+  "course": {
+   "$oid": "d301d51c73d7f117bbbab5bd"
+  },
+  "student": {
+   "$oid": "ac1f0e925ecd0262a3c0d05b"
+  },
+  "text": "Submission by Mona Adel for Midterm lab.",
+  "late": false,
+  "status": "graded",
+  "submittedAt": {
+   "$date": "2026-11-28T19:00:00.000Z"
+  },
+  "createdAt": {
+   "$date": "2026-11-28T19:00:00.000Z"
+  },
+  "updatedAt": {
+   "$date": "2026-11-28T19:00:00.000Z"
+  },
+  "__v": 0,
+  "score": 29,
+  "feedback": "Good effort, see comments in class.",
+  "gradedBy": {
+   "$oid": "9dfffe450852c20c8876f6e5"
+  },
+  "gradedAt": {
+   "$date": "2026-11-30T09:00:00.000Z"
+  }
+ },
+ {
+  "_id": {
+   "$oid": "0d1dcb75919bcd81fe335af9"
+  },
+  "assignment": {
+   "$oid": "8147081e0ef4b793b96bd25b"
+  },
+  "course": {
+   "$oid": "d301d51c73d7f117bbbab5bd"
+  },
+  "student": {
+   "$oid": "f365a00467c7b6fc09489c92"
+  },
+  "text": "Submission by Youssef Ali for Midterm lab.",
+  "late": false,
+  "status": "graded",
+  "submittedAt": {
+   "$date": "2026-11-28T12:00:00.000Z"
+  },
+  "createdAt": {
+   "$date": "2026-11-28T12:00:00.000Z"
+  },
+  "updatedAt": {
+   "$date": "2026-11-28T12:00:00.000Z"
+  },
+  "__v": 0,
+  "score": 36,
+  "feedback": "Good effort, see comments in class.",
+  "gradedBy": {
+   "$oid": "9dfffe450852c20c8876f6e5"
+  },
+  "gradedAt": {
+   "$date": "2026-11-30T09:00:00.000Z"
+  }
+ },
+ {
+  "_id": {
+   "$oid": "45aa895db1480e7013d88202"
+  },
+  "assignment": {
+   "$oid": "8147081e0ef4b793b96bd25b"
+  },
+  "course": {
+   "$oid": "d301d51c73d7f117bbbab5bd"
+  },
+  "student": {
+   "$oid": "29ec438ba3b767df3d85022d"
+  },
+  "text": "Submission by Nour Samir for Midterm lab.",
+  "late": false,
+  "status": "graded",
+  "submittedAt": {
+   "$date": "2026-11-28T05:00:00.000Z"
+  },
+  "createdAt": {
+   "$date": "2026-11-28T05:00:00.000Z"
+  },
+  "updatedAt": {
+   "$date": "2026-11-28T05:00:00.000Z"
+  },
+  "__v": 0,
+  "score": 42,
+  "feedback": "Excellent work.",
+  "gradedBy": {
+   "$oid": "9dfffe450852c20c8876f6e5"
+  },
+  "gradedAt": {
+   "$date": "2026-11-30T09:00:00.000Z"
+  }
+ },
+ {
+  "_id": {
+   "$oid": "fb77a13c420bba71860277e1"
+  },
+  "assignment": {
+   "$oid": "8147081e0ef4b793b96bd25b"
+  },
+  "course": {
+   "$oid": "d301d51c73d7f117bbbab5bd"
+  },
+  "student": {
+   "$oid": "aaf3ea906e6c25ced07ebc7a"
+  },
+  "text": "Submission by Karim Fathy for Midterm lab.",
+  "late": true,
+  "status": "graded",
+  "submittedAt": {
+   "$date": "2026-11-29T14:00:00.000Z"
+  },
+  "createdAt": {
+   "$date": "2026-11-29T14:00:00.000Z"
+  },
+  "updatedAt": {
+   "$date": "2026-11-29T14:00:00.000Z"
+  },
+  "__v": 0,
+  "score": 48,
+  "feedback": "Excellent work.",
+  "gradedBy": {
+   "$oid": "9dfffe450852c20c8876f6e5"
+  },
+  "gradedAt": {
+   "$date": "2026-11-30T09:00:00.000Z"
+  }
+ },
+ {
+  "_id": {
+   "$oid": "f4059d4d5b9f0b97d3bcb32f"
+  },
+  "assignment": {
+   "$oid": "8147081e0ef4b793b96bd25b"
+  },
+  "course": {
+   "$oid": "d301d51c73d7f117bbbab5bd"
+  },
+  "student": {
+   "$oid": "f35a5a250c53083c89f80886"
+  },
+  "text": "Submission by Ahmed Tarek for Midterm lab.",
+  "late": false,
+  "status": "graded",
+  "submittedAt": {
+   "$date": "2026-11-29T00:00:00.000Z"
+  },
+  "createdAt": {
+   "$date": "2026-11-29T00:00:00.000Z"
+  },
+  "updatedAt": {
+   "$date": "2026-11-29T00:00:00.000Z"
+  },
+  "__v": 0,
+  "score": 39,
+  "feedback": "Good effort, see comments in class.",
+  "gradedBy": {
+   "$oid": "9dfffe450852c20c8876f6e5"
+  },
+  "gradedAt": {
+   "$date": "2026-11-30T09:00:00.000Z"
+  }
+ },
+ {
+  "_id": {
+   "$oid": "acd930f24f766d9084c72708"
+  },
+  "assignment": {
+   "$oid": "8147081e0ef4b793b96bd25b"
+  },
+  "course": {
+   "$oid": "d301d51c73d7f117bbbab5bd"
+  },
+  "student": {
+   "$oid": "4d97989a52fe4670c822e7a1"
+  },
+  "text": "Submission by Hana Ibrahim for Midterm lab.",
+  "late": false,
+  "status": "graded",
+  "submittedAt": {
+   "$date": "2026-11-28T17:00:00.000Z"
+  },
+  "createdAt": {
+   "$date": "2026-11-28T17:00:00.000Z"
+  },
+  "updatedAt": {
+   "$date": "2026-11-28T17:00:00.000Z"
+  },
+  "__v": 0,
+  "score": 46,
+  "feedback": "Excellent work.",
+  "gradedBy": {
+   "$oid": "9dfffe450852c20c8876f6e5"
+  },
+  "gradedAt": {
+   "$date": "2026-11-30T09:00:00.000Z"
+  }
+ },
+ {
+  "_id": {
+   "$oid": "9b1e5c72ea907c4db39c8153"
+  },
+  "assignment": {
+   "$oid": "8147081e0ef4b793b96bd25b"
+  },
+  "course": {
+   "$oid": "d301d51c73d7f117bbbab5bd"
+  },
+  "student": {
+   "$oid": "8d26be048e347b24aabf0a5a"
+  },
+  "text": "Submission by Salma Nabil for Midterm lab.",
+  "late": false,
+  "status": "graded",
+  "submittedAt": {
+   "$date": "2026-11-28T03:00:00.000Z"
+  },
+  "createdAt": {
+   "$date": "2026-11-28T03:00:00.000Z"
+  },
+  "updatedAt": {
+   "$date": "2026-11-28T03:00:00.000Z"
+  },
+  "__v": 0,
+  "score": 36,
+  "feedback": "Good effort, see comments in class.",
+  "gradedBy": {
+   "$oid": "9dfffe450852c20c8876f6e5"
+  },
+  "gradedAt": {
+   "$date": "2026-11-30T09:00:00.000Z"
+  }
+ },
+ {
+  "_id": {
+   "$oid": "a2ff39b37e9bae3f9b3a22ce"
+  },
+  "assignment": {
+   "$oid": "e05695be231b7a907ef9f9f5"
+  },
+  "course": {
+   "$oid": "d301d51c73d7f117bbbab5bd"
+  },
+  "student": {
+   "$oid": "ea8cf361e506d4784caedb29"
+  },
+  "text": "Submission by Student One for Peer review report.",
+  "late": false,
+  "status": "submitted",
+  "submittedAt": {
+   "$date": "2026-12-06T23:00:00.000Z"
+  },
+  "createdAt": {
+   "$date": "2026-12-06T23:00:00.000Z"
+  },
+  "updatedAt": {
+   "$date": "2026-12-06T23:00:00.000Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "f4fd0f351794d87f431cc908"
+  },
+  "assignment": {
+   "$oid": "e05695be231b7a907ef9f9f5"
+  },
+  "course": {
+   "$oid": "d301d51c73d7f117bbbab5bd"
+  },
+  "student": {
+   "$oid": "ac1f0e925ecd0262a3c0d05b"
+  },
+  "text": "Submission by Mona Adel for Peer review report.",
+  "late": false,
+  "status": "submitted",
+  "submittedAt": {
+   "$date": "2026-12-06T16:00:00.000Z"
+  },
+  "createdAt": {
+   "$date": "2026-12-06T16:00:00.000Z"
+  },
+  "updatedAt": {
+   "$date": "2026-12-06T16:00:00.000Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "a4a7530ba4ffc19e838ec77e"
+  },
+  "assignment": {
+   "$oid": "e05695be231b7a907ef9f9f5"
+  },
+  "course": {
+   "$oid": "d301d51c73d7f117bbbab5bd"
+  },
+  "student": {
+   "$oid": "f365a00467c7b6fc09489c92"
+  },
+  "text": "Submission by Youssef Ali for Peer review report.",
+  "late": false,
+  "status": "submitted",
+  "submittedAt": {
+   "$date": "2026-12-06T09:00:00.000Z"
+  },
+  "createdAt": {
+   "$date": "2026-12-06T09:00:00.000Z"
+  },
+  "updatedAt": {
+   "$date": "2026-12-06T09:00:00.000Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "2c1acf38f418ea9b09b98d41"
+  },
+  "assignment": {
+   "$oid": "e05695be231b7a907ef9f9f5"
+  },
+  "course": {
+   "$oid": "d301d51c73d7f117bbbab5bd"
+  },
+  "student": {
+   "$oid": "29ec438ba3b767df3d85022d"
+  },
+  "text": "Submission by Nour Samir for Peer review report.",
+  "late": false,
+  "status": "submitted",
+  "submittedAt": {
+   "$date": "2026-12-06T02:00:00.000Z"
+  },
+  "createdAt": {
+   "$date": "2026-12-06T02:00:00.000Z"
+  },
+  "updatedAt": {
+   "$date": "2026-12-06T02:00:00.000Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "80de6dd1488f153a8157e45e"
+  },
+  "assignment": {
+   "$oid": "e05695be231b7a907ef9f9f5"
+  },
+  "course": {
+   "$oid": "d301d51c73d7f117bbbab5bd"
+  },
+  "student": {
+   "$oid": "f35a5a250c53083c89f80886"
+  },
+  "text": "Submission by Ahmed Tarek for Peer review report.",
+  "late": false,
+  "status": "submitted",
+  "submittedAt": {
+   "$date": "2026-12-06T21:00:00.000Z"
+  },
+  "createdAt": {
+   "$date": "2026-12-06T21:00:00.000Z"
+  },
+  "updatedAt": {
+   "$date": "2026-12-06T21:00:00.000Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "2d83ed9ba6121bfc97ccf156"
+  },
+  "assignment": {
+   "$oid": "e05695be231b7a907ef9f9f5"
+  },
+  "course": {
+   "$oid": "d301d51c73d7f117bbbab5bd"
+  },
+  "student": {
+   "$oid": "4d97989a52fe4670c822e7a1"
+  },
+  "text": "Submission by Hana Ibrahim for Peer review report.",
+  "late": false,
+  "status": "submitted",
+  "submittedAt": {
+   "$date": "2026-12-06T14:00:00.000Z"
+  },
+  "createdAt": {
+   "$date": "2026-12-06T14:00:00.000Z"
+  },
+  "updatedAt": {
+   "$date": "2026-12-06T14:00:00.000Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "57ca5eb7aa102812c06f7fec"
+  },
+  "assignment": {
+   "$oid": "e05695be231b7a907ef9f9f5"
+  },
+  "course": {
+   "$oid": "d301d51c73d7f117bbbab5bd"
+  },
+  "student": {
+   "$oid": "2903f561141dce78562f864f"
+  },
+  "text": "Submission by Mariam Fouad for Peer review report.",
+  "late": false,
+  "status": "submitted",
+  "submittedAt": {
+   "$date": "2026-12-07T09:00:00.000Z"
+  },
+  "createdAt": {
+   "$date": "2026-12-07T09:00:00.000Z"
+  },
+  "updatedAt": {
+   "$date": "2026-12-07T09:00:00.000Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "991510b7454218db369bebfa"
+  },
+  "assignment": {
+   "$oid": "8775199eef9f0e290ae7ae0b"
+  },
+  "course": {
+   "$oid": "bccb6e8ee166c825c607f79d"
+  },
+  "student": {
+   "$oid": "ea8cf361e506d4784caedb29"
+  },
+  "text": "Submission by Student One for Project proposal.",
+  "late": false,
+  "status": "graded",
+  "submittedAt": {
+   "$date": "2026-11-16T17:00:00.000Z"
+  },
+  "createdAt": {
+   "$date": "2026-11-16T17:00:00.000Z"
+  },
+  "updatedAt": {
+   "$date": "2026-11-16T17:00:00.000Z"
+  },
+  "__v": 0,
+  "score": 66,
+  "feedback": "Good effort, see comments in class.",
+  "gradedBy": {
+   "$oid": "ba7ca430b23b614c7f0b05f7"
+  },
+  "gradedAt": {
+   "$date": "2026-11-18T09:00:00.000Z"
+  }
+ },
+ {
+  "_id": {
+   "$oid": "7ad2a1b2417d8b9140e7f485"
+  },
+  "assignment": {
+   "$oid": "8775199eef9f0e290ae7ae0b"
+  },
+  "course": {
+   "$oid": "bccb6e8ee166c825c607f79d"
+  },
+  "student": {
+   "$oid": "ac1f0e925ecd0262a3c0d05b"
+  },
+  "text": "Submission by Mona Adel for Project proposal.",
+  "late": false,
+  "status": "graded",
+  "submittedAt": {
+   "$date": "2026-11-16T10:00:00.000Z"
+  },
+  "createdAt": {
+   "$date": "2026-11-16T10:00:00.000Z"
+  },
+  "updatedAt": {
+   "$date": "2026-11-16T10:00:00.000Z"
+  },
+  "__v": 0,
+  "score": 79,
+  "feedback": "Good effort, see comments in class.",
+  "gradedBy": {
+   "$oid": "ba7ca430b23b614c7f0b05f7"
+  },
+  "gradedAt": {
+   "$date": "2026-11-18T09:00:00.000Z"
+  }
+ },
+ {
+  "_id": {
+   "$oid": "1250b3f06795759aeeea970d"
+  },
+  "assignment": {
+   "$oid": "8775199eef9f0e290ae7ae0b"
+  },
+  "course": {
+   "$oid": "bccb6e8ee166c825c607f79d"
+  },
+  "student": {
+   "$oid": "29ec438ba3b767df3d85022d"
+  },
+  "text": "Submission by Nour Samir for Project proposal.",
+  "late": true,
+  "status": "graded",
+  "submittedAt": {
+   "$date": "2026-11-17T12:00:00.000Z"
+  },
+  "createdAt": {
+   "$date": "2026-11-17T12:00:00.000Z"
+  },
+  "updatedAt": {
+   "$date": "2026-11-17T12:00:00.000Z"
+  },
+  "__v": 0,
+  "score": 60,
+  "feedback": "Good effort, see comments in class.",
+  "gradedBy": {
+   "$oid": "ba7ca430b23b614c7f0b05f7"
+  },
+  "gradedAt": {
+   "$date": "2026-11-18T09:00:00.000Z"
+  }
+ },
+ {
+  "_id": {
+   "$oid": "8f4686cd3bd02a26a910616c"
+  },
+  "assignment": {
+   "$oid": "8775199eef9f0e290ae7ae0b"
+  },
+  "course": {
+   "$oid": "bccb6e8ee166c825c607f79d"
+  },
+  "student": {
+   "$oid": "ff807a81a74554a6e8521b10"
+  },
+  "text": "Submission by Laila Mostafa for Project proposal.",
+  "late": false,
+  "status": "graded",
+  "submittedAt": {
+   "$date": "2026-11-16T22:00:00.000Z"
+  },
+  "createdAt": {
+   "$date": "2026-11-16T22:00:00.000Z"
+  },
+  "updatedAt": {
+   "$date": "2026-11-16T22:00:00.000Z"
+  },
+  "__v": 0,
+  "score": 86,
+  "feedback": "Excellent work.",
+  "gradedBy": {
+   "$oid": "ba7ca430b23b614c7f0b05f7"
+  },
+  "gradedAt": {
+   "$date": "2026-11-18T09:00:00.000Z"
+  }
+ },
+ {
+  "_id": {
+   "$oid": "a4e499ccb7618cc7ea669710"
+  },
+  "assignment": {
+   "$oid": "8775199eef9f0e290ae7ae0b"
+  },
+  "course": {
+   "$oid": "bccb6e8ee166c825c607f79d"
+  },
+  "student": {
+   "$oid": "f35a5a250c53083c89f80886"
+  },
+  "text": "Submission by Ahmed Tarek for Project proposal.",
+  "late": false,
+  "status": "graded",
+  "submittedAt": {
+   "$date": "2026-11-16T15:00:00.000Z"
+  },
+  "createdAt": {
+   "$date": "2026-11-16T15:00:00.000Z"
+  },
+  "updatedAt": {
+   "$date": "2026-11-16T15:00:00.000Z"
+  },
+  "__v": 0,
+  "score": 99,
+  "feedback": "Excellent work.",
+  "gradedBy": {
+   "$oid": "ba7ca430b23b614c7f0b05f7"
+  },
+  "gradedAt": {
+   "$date": "2026-11-18T09:00:00.000Z"
+  }
+ },
+ {
+  "_id": {
+   "$oid": "117e47d67dc870e3cf900175"
+  },
+  "assignment": {
+   "$oid": "8775199eef9f0e290ae7ae0b"
+  },
+  "course": {
+   "$oid": "bccb6e8ee166c825c607f79d"
+  },
+  "student": {
+   "$oid": "771dd9903b2e55b2e7d054cd"
+  },
+  "text": "Submission by Ziad Mahmoud for Project proposal.",
+  "late": true,
+  "status": "graded",
+  "submittedAt": {
+   "$date": "2026-11-17T17:00:00.000Z"
+  },
+  "createdAt": {
+   "$date": "2026-11-17T17:00:00.000Z"
+  },
+  "updatedAt": {
+   "$date": "2026-11-17T17:00:00.000Z"
+  },
+  "__v": 0,
+  "score": 80,
+  "feedback": "Good effort, see comments in class.",
+  "gradedBy": {
+   "$oid": "ba7ca430b23b614c7f0b05f7"
+  },
+  "gradedAt": {
+   "$date": "2026-11-18T09:00:00.000Z"
+  }
+ },
+ {
+  "_id": {
+   "$oid": "ee2900435aa010ffd62ada9a"
+  },
+  "assignment": {
+   "$oid": "8775199eef9f0e290ae7ae0b"
+  },
+  "course": {
+   "$oid": "bccb6e8ee166c825c607f79d"
+  },
+  "student": {
+   "$oid": "8d26be048e347b24aabf0a5a"
+  },
+  "text": "Submission by Salma Nabil for Project proposal.",
+  "late": true,
+  "status": "graded",
+  "submittedAt": {
+   "$date": "2026-11-17T10:00:00.000Z"
+  },
+  "createdAt": {
+   "$date": "2026-11-17T10:00:00.000Z"
+  },
+  "updatedAt": {
+   "$date": "2026-11-17T10:00:00.000Z"
+  },
+  "__v": 0,
+  "score": 93,
+  "feedback": "Excellent work.",
+  "gradedBy": {
+   "$oid": "ba7ca430b23b614c7f0b05f7"
+  },
+  "gradedAt": {
+   "$date": "2026-11-18T09:00:00.000Z"
+  }
+ },
+ {
+  "_id": {
+   "$oid": "9183d309dc0ed5c319504096"
+  },
+  "assignment": {
+   "$oid": "8775199eef9f0e290ae7ae0b"
+  },
+  "course": {
+   "$oid": "bccb6e8ee166c825c607f79d"
+  },
+  "student": {
+   "$oid": "7ca25de9b5fbec313e718881"
+  },
+  "text": "Submission by Tamer Gamal for Project proposal.",
+  "late": false,
+  "status": "graded",
+  "submittedAt": {
+   "$date": "2026-11-16T20:00:00.000Z"
+  },
+  "createdAt": {
+   "$date": "2026-11-16T20:00:00.000Z"
+  },
+  "updatedAt": {
+   "$date": "2026-11-16T20:00:00.000Z"
+  },
+  "__v": 0,
+  "score": 74,
+  "feedback": "Good effort, see comments in class.",
+  "gradedBy": {
+   "$oid": "ba7ca430b23b614c7f0b05f7"
+  },
+  "gradedAt": {
+   "$date": "2026-11-18T09:00:00.000Z"
+  }
+ },
+ {
+  "_id": {
+   "$oid": "bf80983a0dfc65ffb69dea5b"
+  },
+  "assignment": {
+   "$oid": "b5863f9bbb246f7465cd5a40"
+  },
+  "course": {
+   "$oid": "bccb6e8ee166c825c607f79d"
+  },
+  "student": {
+   "$oid": "ea8cf361e506d4784caedb29"
+  },
+  "text": "Submission by Student One for Midterm lab.",
+  "late": false,
+  "status": "graded",
+  "submittedAt": {
+   "$date": "2026-11-29T14:00:00.000Z"
+  },
+  "createdAt": {
+   "$date": "2026-11-29T14:00:00.000Z"
+  },
+  "updatedAt": {
+   "$date": "2026-11-29T14:00:00.000Z"
+  },
+  "__v": 0,
+  "score": 36,
+  "feedback": "Good effort, see comments in class.",
+  "gradedBy": {
+   "$oid": "ba7ca430b23b614c7f0b05f7"
+  },
+  "gradedAt": {
+   "$date": "2026-12-01T09:00:00.000Z"
+  }
+ },
+ {
+  "_id": {
+   "$oid": "f847dfdc1829938576a31a18"
+  },
+  "assignment": {
+   "$oid": "b5863f9bbb246f7465cd5a40"
+  },
+  "course": {
+   "$oid": "bccb6e8ee166c825c607f79d"
+  },
+  "student": {
+   "$oid": "f365a00467c7b6fc09489c92"
+  },
+  "text": "Submission by Youssef Ali for Midterm lab.",
+  "late": true,
+  "status": "graded",
+  "submittedAt": {
+   "$date": "2026-11-30T16:00:00.000Z"
+  },
+  "createdAt": {
+   "$date": "2026-11-30T16:00:00.000Z"
+  },
+  "updatedAt": {
+   "$date": "2026-11-30T16:00:00.000Z"
+  },
+  "__v": 0,
+  "score": 50,
+  "feedback": "Excellent work.",
+  "gradedBy": {
+   "$oid": "ba7ca430b23b614c7f0b05f7"
+  },
+  "gradedAt": {
+   "$date": "2026-12-01T09:00:00.000Z"
+  }
+ },
+ {
+  "_id": {
+   "$oid": "12ccb1631764bedad8a3b1f7"
+  },
+  "assignment": {
+   "$oid": "b5863f9bbb246f7465cd5a40"
+  },
+  "course": {
+   "$oid": "bccb6e8ee166c825c607f79d"
+  },
+  "student": {
+   "$oid": "29ec438ba3b767df3d85022d"
+  },
+  "text": "Submission by Nour Samir for Midterm lab.",
+  "late": false,
+  "status": "graded",
+  "submittedAt": {
+   "$date": "2026-11-30T09:00:00.000Z"
+  },
+  "createdAt": {
+   "$date": "2026-11-30T09:00:00.000Z"
+  },
+  "updatedAt": {
+   "$date": "2026-11-30T09:00:00.000Z"
+  },
+  "__v": 0,
+  "score": 34,
+  "feedback": "Good effort, see comments in class.",
+  "gradedBy": {
+   "$oid": "ba7ca430b23b614c7f0b05f7"
+  },
+  "gradedAt": {
+   "$date": "2026-12-01T09:00:00.000Z"
+  }
+ },
+ {
+  "_id": {
+   "$oid": "9e472ca2e75f664323ea3a67"
+  },
+  "assignment": {
+   "$oid": "b5863f9bbb246f7465cd5a40"
+  },
+  "course": {
+   "$oid": "bccb6e8ee166c825c607f79d"
+  },
+  "student": {
+   "$oid": "ff807a81a74554a6e8521b10"
+  },
+  "text": "Submission by Laila Mostafa for Midterm lab.",
+  "late": false,
+  "status": "graded",
+  "submittedAt": {
+   "$date": "2026-11-29T19:00:00.000Z"
+  },
+  "createdAt": {
+   "$date": "2026-11-29T19:00:00.000Z"
+  },
+  "updatedAt": {
+   "$date": "2026-11-29T19:00:00.000Z"
+  },
+  "__v": 0,
+  "score": 46,
+  "feedback": "Excellent work.",
+  "gradedBy": {
+   "$oid": "ba7ca430b23b614c7f0b05f7"
+  },
+  "gradedAt": {
+   "$date": "2026-12-01T09:00:00.000Z"
+  }
+ },
+ {
+  "_id": {
+   "$oid": "61409f30107a9cb987b5b26b"
+  },
+  "assignment": {
+   "$oid": "b5863f9bbb246f7465cd5a40"
+  },
+  "course": {
+   "$oid": "bccb6e8ee166c825c607f79d"
+  },
+  "student": {
+   "$oid": "771dd9903b2e55b2e7d054cd"
+  },
+  "text": "Submission by Ziad Mahmoud for Midterm lab.",
+  "late": true,
+  "status": "graded",
+  "submittedAt": {
+   "$date": "2026-11-30T14:00:00.000Z"
+  },
+  "createdAt": {
+   "$date": "2026-11-30T14:00:00.000Z"
+  },
+  "updatedAt": {
+   "$date": "2026-11-30T14:00:00.000Z"
+  },
+  "__v": 0,
+  "score": 44,
+  "feedback": "Excellent work.",
+  "gradedBy": {
+   "$oid": "ba7ca430b23b614c7f0b05f7"
+  },
+  "gradedAt": {
+   "$date": "2026-12-01T09:00:00.000Z"
+  }
+ },
+ {
+  "_id": {
+   "$oid": "0869922c9d2d7c03a2f31457"
+  },
+  "assignment": {
+   "$oid": "b5863f9bbb246f7465cd5a40"
+  },
+  "course": {
+   "$oid": "bccb6e8ee166c825c607f79d"
+  },
+  "student": {
+   "$oid": "8d26be048e347b24aabf0a5a"
+  },
+  "text": "Submission by Salma Nabil for Midterm lab.",
+  "late": false,
+  "status": "graded",
+  "submittedAt": {
+   "$date": "2026-11-30T07:00:00.000Z"
+  },
+  "createdAt": {
+   "$date": "2026-11-30T07:00:00.000Z"
+  },
+  "updatedAt": {
+   "$date": "2026-11-30T07:00:00.000Z"
+  },
+  "__v": 0,
+  "score": 28,
+  "feedback": "Good effort, see comments in class.",
+  "gradedBy": {
+   "$oid": "ba7ca430b23b614c7f0b05f7"
+  },
+  "gradedAt": {
+   "$date": "2026-12-01T09:00:00.000Z"
+  }
+ },
+ {
+  "_id": {
+   "$oid": "615dd286a65c71a3f2396a47"
+  },
+  "assignment": {
+   "$oid": "43d90dc6f85d979879f7893b"
+  },
+  "course": {
+   "$oid": "af8acfa3a4d4ded10bca28d0"
+  },
+  "student": {
+   "$oid": "ea8cf361e506d4784caedb29"
+  },
+  "text": "Submission by Student One for Project proposal.",
+  "late": false,
+  "status": "graded",
+  "submittedAt": {
+   "$date": "2026-11-17T05:00:00.000Z"
+  },
+  "createdAt": {
+   "$date": "2026-11-17T05:00:00.000Z"
+  },
+  "updatedAt": {
+   "$date": "2026-11-17T05:00:00.000Z"
+  },
+  "__v": 0,
+  "score": 94,
+  "feedback": "Excellent work.",
+  "gradedBy": {
+   "$oid": "ba7ca430b23b614c7f0b05f7"
+  },
+  "gradedAt": {
+   "$date": "2026-11-19T09:00:00.000Z"
+  }
+ },
+ {
+  "_id": {
+   "$oid": "e8b37fb86fa9aaef4d69f1e8"
+  },
+  "assignment": {
+   "$oid": "43d90dc6f85d979879f7893b"
+  },
+  "course": {
+   "$oid": "af8acfa3a4d4ded10bca28d0"
+  },
+  "student": {
+   "$oid": "ac1f0e925ecd0262a3c0d05b"
+  },
+  "text": "Submission by Mona Adel for Project proposal.",
+  "late": true,
+  "status": "graded",
+  "submittedAt": {
+   "$date": "2026-11-18T14:00:00.000Z"
+  },
+  "createdAt": {
+   "$date": "2026-11-18T14:00:00.000Z"
+  },
+  "updatedAt": {
+   "$date": "2026-11-18T14:00:00.000Z"
+  },
+  "__v": 0,
+  "score": 62,
+  "feedback": "Good effort, see comments in class.",
+  "gradedBy": {
+   "$oid": "ba7ca430b23b614c7f0b05f7"
+  },
+  "gradedAt": {
+   "$date": "2026-11-19T09:00:00.000Z"
+  }
+ },
+ {
+  "_id": {
+   "$oid": "adb5308e922d92b3b5e36156"
+  },
+  "assignment": {
+   "$oid": "43d90dc6f85d979879f7893b"
+  },
+  "course": {
+   "$oid": "af8acfa3a4d4ded10bca28d0"
+  },
+  "student": {
+   "$oid": "f365a00467c7b6fc09489c92"
+  },
+  "text": "Submission by Youssef Ali for Project proposal.",
+  "late": false,
+  "status": "graded",
+  "submittedAt": {
+   "$date": "2026-11-18T07:00:00.000Z"
+  },
+  "createdAt": {
+   "$date": "2026-11-18T07:00:00.000Z"
+  },
+  "updatedAt": {
+   "$date": "2026-11-18T07:00:00.000Z"
+  },
+  "__v": 0,
+  "score": 75,
+  "feedback": "Good effort, see comments in class.",
+  "gradedBy": {
+   "$oid": "ba7ca430b23b614c7f0b05f7"
+  },
+  "gradedAt": {
+   "$date": "2026-11-19T09:00:00.000Z"
+  }
+ },
+ {
+  "_id": {
+   "$oid": "26cd3b7212ed516313e6e6cd"
+  },
+  "assignment": {
+   "$oid": "43d90dc6f85d979879f7893b"
+  },
+  "course": {
+   "$oid": "af8acfa3a4d4ded10bca28d0"
+  },
+  "student": {
+   "$oid": "aaf3ea906e6c25ced07ebc7a"
+  },
+  "text": "Submission by Karim Fathy for Project proposal.",
+  "late": false,
+  "status": "graded",
+  "submittedAt": {
+   "$date": "2026-11-17T17:00:00.000Z"
+  },
+  "createdAt": {
+   "$date": "2026-11-17T17:00:00.000Z"
+  },
+  "updatedAt": {
+   "$date": "2026-11-17T17:00:00.000Z"
+  },
+  "__v": 0,
+  "score": 56,
+  "feedback": "Good effort, see comments in class.",
+  "gradedBy": {
+   "$oid": "ba7ca430b23b614c7f0b05f7"
+  },
+  "gradedAt": {
+   "$date": "2026-11-19T09:00:00.000Z"
+  }
+ },
+ {
+  "_id": {
+   "$oid": "d5b7c005babaea8ccf5e8fe9"
+  },
+  "assignment": {
+   "$oid": "43d90dc6f85d979879f7893b"
+  },
+  "course": {
+   "$oid": "af8acfa3a4d4ded10bca28d0"
+  },
+  "student": {
+   "$oid": "ff807a81a74554a6e8521b10"
+  },
+  "text": "Submission by Laila Mostafa for Project proposal.",
+  "late": false,
+  "status": "graded",
+  "submittedAt": {
+   "$date": "2026-11-17T10:00:00.000Z"
+  },
+  "createdAt": {
+   "$date": "2026-11-17T10:00:00.000Z"
+  },
+  "updatedAt": {
+   "$date": "2026-11-17T10:00:00.000Z"
+  },
+  "__v": 0,
+  "score": 69,
+  "feedback": "Good effort, see comments in class.",
+  "gradedBy": {
+   "$oid": "ba7ca430b23b614c7f0b05f7"
+  },
+  "gradedAt": {
+   "$date": "2026-11-19T09:00:00.000Z"
+  }
+ },
+ {
+  "_id": {
+   "$oid": "f750593403165b29ddc4be40"
+  },
+  "assignment": {
+   "$oid": "43d90dc6f85d979879f7893b"
+  },
+  "course": {
+   "$oid": "af8acfa3a4d4ded10bca28d0"
+  },
+  "student": {
+   "$oid": "4d97989a52fe4670c822e7a1"
+  },
+  "text": "Submission by Hana Ibrahim for Project proposal.",
+  "late": true,
+  "status": "graded",
+  "submittedAt": {
+   "$date": "2026-11-18T12:00:00.000Z"
+  },
+  "createdAt": {
+   "$date": "2026-11-18T12:00:00.000Z"
+  },
+  "updatedAt": {
+   "$date": "2026-11-18T12:00:00.000Z"
+  },
+  "__v": 0,
+  "score": 95,
+  "feedback": "Excellent work.",
+  "gradedBy": {
+   "$oid": "ba7ca430b23b614c7f0b05f7"
+  },
+  "gradedAt": {
+   "$date": "2026-11-19T09:00:00.000Z"
+  }
+ },
+ {
+  "_id": {
+   "$oid": "3977108c95237ab728f4f462"
+  },
+  "assignment": {
+   "$oid": "43d90dc6f85d979879f7893b"
+  },
+  "course": {
+   "$oid": "af8acfa3a4d4ded10bca28d0"
+  },
+  "student": {
+   "$oid": "2903f561141dce78562f864f"
+  },
+  "text": "Submission by Mariam Fouad for Project proposal.",
+  "late": false,
+  "status": "graded",
+  "submittedAt": {
+   "$date": "2026-11-17T15:00:00.000Z"
+  },
+  "createdAt": {
+   "$date": "2026-11-17T15:00:00.000Z"
+  },
+  "updatedAt": {
+   "$date": "2026-11-17T15:00:00.000Z"
+  },
+  "__v": 0,
+  "score": 89,
+  "feedback": "Excellent work.",
+  "gradedBy": {
+   "$oid": "ba7ca430b23b614c7f0b05f7"
+  },
+  "gradedAt": {
+   "$date": "2026-11-19T09:00:00.000Z"
+  }
+ },
+ {
+  "_id": {
+   "$oid": "d589a87e4b68f71f536bf720"
+  },
+  "assignment": {
+   "$oid": "43d90dc6f85d979879f7893b"
+  },
+  "course": {
+   "$oid": "af8acfa3a4d4ded10bca28d0"
+  },
+  "student": {
+   "$oid": "7ca25de9b5fbec313e718881"
+  },
+  "text": "Submission by Tamer Gamal for Project proposal.",
+  "late": false,
+  "status": "graded",
+  "submittedAt": {
+   "$date": "2026-11-17T08:00:00.000Z"
+  },
+  "createdAt": {
+   "$date": "2026-11-17T08:00:00.000Z"
+  },
+  "updatedAt": {
+   "$date": "2026-11-17T08:00:00.000Z"
+  },
+  "__v": 0,
+  "score": 57,
+  "feedback": "Good effort, see comments in class.",
+  "gradedBy": {
+   "$oid": "ba7ca430b23b614c7f0b05f7"
+  },
+  "gradedAt": {
+   "$date": "2026-11-19T09:00:00.000Z"
+  }
+ },
+ {
+  "_id": {
+   "$oid": "728182f24c485b1077a33920"
+  },
+  "assignment": {
+   "$oid": "ae75d4d952b55b8308871e8a"
+  },
+  "course": {
+   "$oid": "af8acfa3a4d4ded10bca28d0"
+  },
+  "student": {
+   "$oid": "ea8cf361e506d4784caedb29"
+  },
+  "text": "Submission by Student One for Midterm lab.",
+  "late": false,
+  "status": "graded",
+  "submittedAt": {
+   "$date": "2026-11-30T02:00:00.000Z"
+  },
+  "createdAt": {
+   "$date": "2026-11-30T02:00:00.000Z"
+  },
+  "updatedAt": {
+   "$date": "2026-11-30T02:00:00.000Z"
+  },
+  "__v": 0,
+  "score": 28,
+  "feedback": "Good effort, see comments in class.",
+  "gradedBy": {
+   "$oid": "ba7ca430b23b614c7f0b05f7"
+  },
+  "gradedAt": {
+   "$date": "2026-12-02T09:00:00.000Z"
+  }
+ },
+ {
+  "_id": {
+   "$oid": "740082bc6c3ae17acbc36051"
+  },
+  "assignment": {
+   "$oid": "ae75d4d952b55b8308871e8a"
+  },
+  "course": {
+   "$oid": "af8acfa3a4d4ded10bca28d0"
+  },
+  "student": {
+   "$oid": "ac1f0e925ecd0262a3c0d05b"
+  },
+  "text": "Submission by Mona Adel for Midterm lab.",
+  "late": true,
+  "status": "graded",
+  "submittedAt": {
+   "$date": "2026-12-01T11:00:00.000Z"
+  },
+  "createdAt": {
+   "$date": "2026-12-01T11:00:00.000Z"
+  },
+  "updatedAt": {
+   "$date": "2026-12-01T11:00:00.000Z"
+  },
+  "__v": 0,
+  "score": 34,
+  "feedback": "Good effort, see comments in class.",
+  "gradedBy": {
+   "$oid": "ba7ca430b23b614c7f0b05f7"
+  },
+  "gradedAt": {
+   "$date": "2026-12-02T09:00:00.000Z"
+  }
+ },
+ {
+  "_id": {
+   "$oid": "177d138b05eff7936f829acc"
+  },
+  "assignment": {
+   "$oid": "ae75d4d952b55b8308871e8a"
+  },
+  "course": {
+   "$oid": "af8acfa3a4d4ded10bca28d0"
+  },
+  "student": {
+   "$oid": "aaf3ea906e6c25ced07ebc7a"
+  },
+  "text": "Submission by Karim Fathy for Midterm lab.",
+  "late": false,
+  "status": "graded",
+  "submittedAt": {
+   "$date": "2026-11-30T14:00:00.000Z"
+  },
+  "createdAt": {
+   "$date": "2026-11-30T14:00:00.000Z"
+  },
+  "updatedAt": {
+   "$date": "2026-11-30T14:00:00.000Z"
+  },
+  "__v": 0,
+  "score": 32,
+  "feedback": "Good effort, see comments in class.",
+  "gradedBy": {
+   "$oid": "ba7ca430b23b614c7f0b05f7"
+  },
+  "gradedAt": {
+   "$date": "2026-12-02T09:00:00.000Z"
+  }
+ },
+ {
+  "_id": {
+   "$oid": "fc67b1085fe981c2a4df4cf5"
+  },
+  "assignment": {
+   "$oid": "ae75d4d952b55b8308871e8a"
+  },
+  "course": {
+   "$oid": "af8acfa3a4d4ded10bca28d0"
+  },
+  "student": {
+   "$oid": "ff807a81a74554a6e8521b10"
+  },
+  "text": "Submission by Laila Mostafa for Midterm lab.",
+  "late": false,
+  "status": "graded",
+  "submittedAt": {
+   "$date": "2026-11-30T07:00:00.000Z"
+  },
+  "createdAt": {
+   "$date": "2026-11-30T07:00:00.000Z"
+  },
+  "updatedAt": {
+   "$date": "2026-11-30T07:00:00.000Z"
+  },
+  "__v": 0,
+  "score": 38,
+  "feedback": "Good effort, see comments in class.",
+  "gradedBy": {
+   "$oid": "ba7ca430b23b614c7f0b05f7"
+  },
+  "gradedAt": {
+   "$date": "2026-12-02T09:00:00.000Z"
+  }
+ },
+ {
+  "_id": {
+   "$oid": "dfcb42b1ec499a6dcd8e9fbd"
+  },
+  "assignment": {
+   "$oid": "ae75d4d952b55b8308871e8a"
+  },
+  "course": {
+   "$oid": "af8acfa3a4d4ded10bca28d0"
+  },
+  "student": {
+   "$oid": "771dd9903b2e55b2e7d054cd"
+  },
+  "text": "Submission by Ziad Mahmoud for Midterm lab.",
+  "late": false,
+  "status": "graded",
+  "submittedAt": {
+   "$date": "2026-12-01T02:00:00.000Z"
+  },
+  "createdAt": {
+   "$date": "2026-12-01T02:00:00.000Z"
+  },
+  "updatedAt": {
+   "$date": "2026-12-01T02:00:00.000Z"
+  },
+  "__v": 0,
+  "score": 35,
+  "feedback": "Good effort, see comments in class.",
+  "gradedBy": {
+   "$oid": "ba7ca430b23b614c7f0b05f7"
+  },
+  "gradedAt": {
+   "$date": "2026-12-02T09:00:00.000Z"
+  }
+ },
+ {
+  "_id": {
+   "$oid": "41d49e10f884e93f7befcb64"
+  },
+  "assignment": {
+   "$oid": "ae75d4d952b55b8308871e8a"
+  },
+  "course": {
+   "$oid": "af8acfa3a4d4ded10bca28d0"
+  },
+  "student": {
+   "$oid": "2903f561141dce78562f864f"
+  },
+  "text": "Submission by Mariam Fouad for Midterm lab.",
+  "late": false,
+  "status": "graded",
+  "submittedAt": {
+   "$date": "2026-11-30T12:00:00.000Z"
+  },
+  "createdAt": {
+   "$date": "2026-11-30T12:00:00.000Z"
+  },
+  "updatedAt": {
+   "$date": "2026-11-30T12:00:00.000Z"
+  },
+  "__v": 0,
+  "score": 48,
+  "feedback": "Excellent work.",
+  "gradedBy": {
+   "$oid": "ba7ca430b23b614c7f0b05f7"
+  },
+  "gradedAt": {
+   "$date": "2026-12-02T09:00:00.000Z"
+  }
+ },
+ {
+  "_id": {
+   "$oid": "7247e4ca378c1f5d5bd9b105"
+  },
+  "assignment": {
+   "$oid": "ae75d4d952b55b8308871e8a"
+  },
+  "course": {
+   "$oid": "af8acfa3a4d4ded10bca28d0"
+  },
+  "student": {
+   "$oid": "7ca25de9b5fbec313e718881"
+  },
+  "text": "Submission by Tamer Gamal for Midterm lab.",
+  "late": false,
+  "status": "graded",
+  "submittedAt": {
+   "$date": "2026-11-30T05:00:00.000Z"
+  },
+  "createdAt": {
+   "$date": "2026-11-30T05:00:00.000Z"
+  },
+  "updatedAt": {
+   "$date": "2026-11-30T05:00:00.000Z"
+  },
+  "__v": 0,
+  "score": 32,
+  "feedback": "Good effort, see comments in class.",
+  "gradedBy": {
+   "$oid": "ba7ca430b23b614c7f0b05f7"
+  },
+  "gradedAt": {
+   "$date": "2026-12-02T09:00:00.000Z"
+  }
+ }
+]

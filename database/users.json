@@ -1,0 +1,257 @@
+[
+ {
+  "_id": {
+   "$oid": "06afac33b41e89be7038e236"
+  },
+  "name": "Admin User",
+  "email": "admin@studyflow.dev",
+  "role": "admin",
+  "active": true,
+  "demoPassword": "Password123",
+  "createdAt": {
+   "$date": "2026-10-06T09:00:00.000Z"
+  },
+  "updatedAt": {
+   "$date": "2026-10-06T09:00:00.000Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "9dfffe450852c20c8876f6e5"
+  },
+  "name": "Dr. Sara Hassan",
+  "email": "staff@studyflow.dev",
+  "role": "staff",
+  "active": true,
+  "demoPassword": "Password123",
+  "createdAt": {
+   "$date": "2026-10-06T09:00:00.000Z"
+  },
+  "updatedAt": {
+   "$date": "2026-10-06T09:00:00.000Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "ba7ca430b23b614c7f0b05f7"
+  },
+  "name": "Prof. Omar Khalil",
+  "email": "omar.khalil@studyflow.dev",
+  "role": "staff",
+  "active": true,
+  "demoPassword": "Password123",
+  "createdAt": {
+   "$date": "2026-10-06T09:00:00.000Z"
+  },
+  "updatedAt": {
+   "$date": "2026-10-06T09:00:00.000Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "ea8cf361e506d4784caedb29"
+  },
+  "name": "Student One",
+  "email": "student@studyflow.dev",
+  "role": "student",
+  "active": true,
+  "demoPassword": "Password123",
+  "createdAt": {
+   "$date": "2026-10-06T09:00:00.000Z"
+  },
+  "updatedAt": {
+   "$date": "2026-10-06T09:00:00.000Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "ac1f0e925ecd0262a3c0d05b"
+  },
+  "name": "Mona Adel",
+  "email": "mona.adel@studyflow.dev",
+  "role": "student",
+  "active": true,
+  "demoPassword": "Password123",
+  "createdAt": {
+   "$date": "2026-10-06T09:00:00.000Z"
+  },
+  "updatedAt": {
+   "$date": "2026-10-06T09:00:00.000Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "f365a00467c7b6fc09489c92"
+  },
+  "name": "Youssef Ali",
+  "email": "youssef.ali@studyflow.dev",
+  "role": "student",
+  "active": true,
+  "demoPassword": "Password123",
+  "createdAt": {
+   "$date": "2026-10-06T09:00:00.000Z"
+  },
+  "updatedAt": {
+   "$date": "2026-10-06T09:00:00.000Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "29ec438ba3b767df3d85022d"
+  },
+  "name": "Nour Samir",
+  "email": "nour.samir@studyflow.dev",
+  "role": "student",
+  "active": true,
+  "demoPassword": "Password123",
+  "createdAt": {
+   "$date": "2026-10-06T09:00:00.000Z"
+  },
+  "updatedAt": {
+   "$date": "2026-10-06T09:00:00.000Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "aaf3ea906e6c25ced07ebc7a"
+  },
+  "name": "Karim Fathy",
+  "email": "karim.fathy@studyflow.dev",
+  "role": "student",
+  "active": true,
+  "demoPassword": "Password123",
+  "createdAt": {
+   "$date": "2026-10-06T09:00:00.000Z"
+  },
+  "updatedAt": {
+   "$date": "2026-10-06T09:00:00.000Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "ff807a81a74554a6e8521b10"
+  },
+  "name": "Laila Mostafa",
+  "email": "laila.mostafa@studyflow.dev",
+  "role": "student",
+  "active": true,
+  "demoPassword": "Password123",
+  "createdAt": {
+   "$date": "2026-10-06T09:00:00.000Z"
+  },
+  "updatedAt": {
+   "$date": "2026-10-06T09:00:00.000Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "f35a5a250c53083c89f80886"
+  },
+  "name": "Ahmed Tarek",
+  "email": "ahmed.tarek@studyflow.dev",
+  "role": "student",
+  "active": true,
+  "demoPassword": "Password123",
+  "createdAt": {
+   "$date": "2026-10-06T09:00:00.000Z"
+  },
+  "updatedAt": {
+   "$date": "2026-10-06T09:00:00.000Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "4d97989a52fe4670c822e7a1"
+  },
+  "name": "Hana Ibrahim",
+  "email": "hana.ibrahim@studyflow.dev",
+  "role": "student",
+  "active": true,
+  "demoPassword": "Password123",
+  "createdAt": {
+   "$date": "2026-10-06T09:00:00.000Z"
+  },
+  "updatedAt": {
+   "$date": "2026-10-06T09:00:00.000Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "771dd9903b2e55b2e7d054cd"
+  },
+  "name": "Ziad Mahmoud",
+  "email": "ziad.mahmoud@studyflow.dev",
+  "role": "student",
+  "active": true,
+  "demoPassword": "Password123",
+  "createdAt": {
+   "$date": "2026-10-06T09:00:00.000Z"
+  },
+  "updatedAt": {
+   "$date": "2026-10-06T09:00:00.000Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "8d26be048e347b24aabf0a5a"
+  },
+  "name": "Salma Nabil",
+  "email": "salma.nabil@studyflow.dev",
+  "role": "student",
+  "active": true,
+  "demoPassword": "Password123",
+  "createdAt": {
+   "$date": "2026-10-06T09:00:00.000Z"
+  },
+  "updatedAt": {
+   "$date": "2026-10-06T09:00:00.000Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "2903f561141dce78562f864f"
+  },
+  "name": "Mariam Fouad",
+  "email": "mariam.fouad@studyflow.dev",
+  "role": "student",
+  "active": true,
+  "demoPassword": "Password123",
+  "createdAt": {
+   "$date": "2026-10-06T09:00:00.000Z"
+  },
+  "updatedAt": {
+   "$date": "2026-10-06T09:00:00.000Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "7ca25de9b5fbec313e718881"
+  },
+  "name": "Tamer Gamal",
+  "email": "tamer.gamal@studyflow.dev",
+  "role": "student",
+  "active": true,
+  "demoPassword": "Password123",
+  "createdAt": {
+   "$date": "2026-10-06T09:00:00.000Z"
+  },
+  "updatedAt": {
+   "$date": "2026-10-06T09:00:00.000Z"
+  },
+  "__v": 0
+ }
+]
