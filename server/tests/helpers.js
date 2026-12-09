@@ -1,6 +1,7 @@
 const mongoose = require('mongoose');
 const bcrypt = require('bcryptjs');
 const { MongoMemoryServer } = require('mongodb-memory-server');
+const connectDB = require('../src/config/db');
 const User = require('../src/models/User');
 require('../src/models/Course');
 require('../src/models/Enrollment');
@@ -16,7 +17,8 @@ let counter = 0;
 
 async function connect() {
   mongod = await MongoMemoryServer.create();
-  await mongoose.connect(mongod.getUri());
+  process.env.MONGO_URI = mongod.getUri();
+  await connectDB();
   await Promise.all(Object.values(mongoose.models).map(m => m.init()));
 }
 

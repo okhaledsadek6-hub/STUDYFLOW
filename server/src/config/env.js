@@ -7,7 +7,9 @@ const nodeEnv = process.env.NODE_ENV || 'development';
 module.exports = {
   nodeEnv,
   port: num(process.env.PORT, 5000),
-  mongoUri: process.env.MONGO_URI,
+  get mongoUri() {
+    return process.env.MONGO_URI;
+  },
   jwtSecret: process.env.JWT_SECRET,
   accessTtl: '15m',
   refreshTtlMs: 7 * 24 * 60 * 60 * 1000,
