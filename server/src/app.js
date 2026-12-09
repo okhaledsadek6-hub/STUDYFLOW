@@ -7,6 +7,7 @@ const cookieParser = require('cookie-parser');
 const mongoSanitize = require('express-mongo-sanitize');
 const swaggerUi = require('swagger-ui-express');
 const env = require('./config/env');
+const connectDB = require('./config/db');
 const openapi = require('./docs/openapi');
 const sanitizeBody = require('./middleware/sanitize');
 const { makeLimiter } = require('./middleware/rateLimit');
@@ -39,7 +40,20 @@ function createApp() {
 
   app.use('/uploads', express.static(env.uploadDir, { setHeaders: res => res.setHeader('Content-Disposition', 'attachment') }));
   app.get('/api/health', health);
-  app.use('/api/v1', v1);
+
+  // Connect to DB only for /api/v1 routes so /api/health responds immediately
+  app.use('/api/v1', async (req, res, next) => {
+    try {
+      if (!env.mongoUri) throw new Error('MONGO_URI is not set.');
+      if (!env.jwtSecret || env.jwtSecret.length < 16) {
+        throw new Error('JWT_SECRET must be set and at least 16 characters long.');
+      }
+      await connectDB();
+      next();
+    } catch (err) {
+      next(err);
+    }
+  }, v1);
 
   // Demo mode: after `npm run build` in client/, the API also serves the React app on the same port.
   const dist = path.join(__dirname, '..', '..', 'client', 'dist');

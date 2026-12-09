@@ -1,4 +1,3 @@
-const express = require('express');
 const http = require('http');
 const env = require('./config/env');
 const connectDB = require('./config/db');
@@ -15,14 +14,20 @@ function validateEnv() {
 
 const app = createApp();
 
-// Ensure DB connection is established for API routes (skip /api/health)
-app.use(async (req, res, next) => {
-  if (req.path === '/api/health') return next();
-  try {
-    validateEnv();
-    await connectDB();
-    next();
-  } catch (err) {
-    next(err);
-  }
-});
+async function startLocalServer() {
+  validateEnv();
+  await connectDB();
+  const server = http.createServer(app);
+  socket.init(server);
+  reminders.schedule();
+  server.listen(env.port, () => console.log(`STUDYFLOW API listening on port ${env.port}`));
+}
+
+if (require.main === module) {
+  startLocalServer().catch((err) => {
+    console.error('Startup failed:', err.message);
+    process.exit(1);
+  });
+}
+
+module.exports = app;
