@@ -4,7 +4,7 @@ const Submission = require('../models/Submission');
 const { notifyMany } = require('./notify');
 const { sendMail } = require('./mailer');
 
-// Background job: for assignments due within 24h, remind every enrolled student who has not submitted yet.
+// For assignments due within 24h, remind every enrolled student who has not submitted yet.
 async function runReminders(now = new Date()) {
   const soon = new Date(now.getTime() + 24 * 60 * 60 * 1000);
   const due = await Assignment.find({ dueDate: { $gt: now, $lte: soon }, reminderSent: false }).populate('course', 'title code');
@@ -24,9 +24,14 @@ async function runReminders(now = new Date()) {
 }
 
 function schedule() {
+  if (process.env.VERCEL) {
+    console.log('Skipping persistent node-cron schedule on Vercel serverless.');
+    return null;
+  }
   const cron = require('node-cron');
-  cron.schedule('0 * * * *', () => runReminders().catch(err => console.error('reminder job failed:', err.message)));
+  const task = cron.schedule('0 * * * *', () => runReminders().catch(err => console.error('reminder job failed:', err.message)));
   console.log('Reminder job scheduled (hourly).');
+  return task;
 }
 
 module.exports = { runReminders, schedule };
