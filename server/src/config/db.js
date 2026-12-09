@@ -13,13 +13,19 @@ async function connectDB() {
   if (mongoose.connection.readyState === 1) return mongoose.connection;
 
   if (!cached.promise) {
-    cached.promise = mongoose.connect(env.mongoUri).then((m) => {
-      console.log('MongoDB connected');
-      return m.connection;
-    }).catch((err) => {
-      cached.promise = null;
-      throw err;
-    });
+    cached.promise = mongoose
+      .connect(env.mongoUri, {
+        serverSelectionTimeoutMS: 8000,
+        connectTimeoutMS: 8000,
+      })
+      .then((m) => {
+        console.log('MongoDB connected');
+        return m.connection;
+      })
+      .catch((err) => {
+        cached.promise = null;
+        throw err;
+      });
   }
 
   cached.conn = await cached.promise;

@@ -14,6 +14,11 @@ function validateEnv() {
 
 const app = createApp();
 
+// Fast health check before DB connection middleware so cold starts/DB stalls don't block it
+app.get('/api/health', (req, res) => {
+  res.status(200).json({ status: 'ok' });
+});
+
 // Ensure DB connection is established before handling requests in serverless mode
 app.use(async (req, res, next) => {
   try {
