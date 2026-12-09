@@ -8,24 +8,36 @@ on:
 jobs:
   server:
     runs-on: ubuntu-latest
-    defaults: { run: { working-directory: server } }
+    defaults:
+      run:
+        working-directory: server
+    services:
+      mongodb:
+        image: mongo:7
+        ports:
+          - 27017:27017
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
-        with: { node-version: 22 }
+        with:
+          node-version: 22
       - run: npm install
       - run: npm test
+        env:
+          NODE_ENV: test
+          MONGO_URI: mongodb://localhost:27017/studyflow_test
+          JWT_SECRET: test-jwt-secret-key-for-ci-123456
 
   client:
     runs-on: ubuntu-latest
-    defaults: { run: { working-directory: client } }
+    defaults:
+      run:
+        working-directory: client
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
-        with: { node-version: 22 }
+        with:
+          node-version: 22
       - run: npm install
       - run: npm test
       - run: npm run build
-
-  # Deployment is triggered by the host (Render/Railway/Vercel/Netlify auto-deploy on push to main).
-  # Configure the host to deploy only after this workflow passes ("wait for CI" option).
